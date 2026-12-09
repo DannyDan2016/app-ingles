@@ -1,0 +1,15 @@
+tipo: situaciones
+nivel: A2
+revisado: false
+situaciones:
+  - leccion: demo-01
+    contexto: daily
+    titulo: "Daily: my small commit"
+    escena: "You are in the daily meeting. Your branch is on the screen. Your team lead asks: 'What did you change?'"
+    imagina: ["¿Qué ves en la pantalla?", "¿Quién te escucha?", "Dibuja la rama y el commit."]
+    frases:
+      - { en: "I make a small commit every day.", es: "Hago un commit pequeño todos los días." }
+      - { en: "She does a review.", es: "Ella hace una revisión." }
+      - { en: "We merge the branch.", es: "Fusionamos la rama." }
+    claude: "my team lead in a daily meeting"
+    mision: "Explain my last commit."

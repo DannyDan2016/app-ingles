@@ -1,0 +1,132 @@
+tipo: situaciones
+nivel: A2
+revisado: false
+situaciones:
+  - leccion: a2-ia-01
+    contexto: daily
+    titulo: "Daily: what my AI tool is doing today"
+    escena: "It is nine in the morning. Your team is on a video call. Your camera is on and you have a coffee on your desk. On your second screen, the AI assistant is writing a test. Your team lead says: 'Good morning! What are you working on?'"
+    imagina:
+      - "Cierra los ojos 30 segundos: ¿quién está en la llamada y qué ves en tu segunda pantalla?"
+      - "¿Qué haces todos los días con la IA y qué está haciendo ella ahora mismo?"
+      - "Dibuja la escena con muñecos de palo y escribe un globo de diálogo para cada persona."
+    frases:
+      - { en: "I use an AI assistant every day.", es: "Uso un asistente de IA todos los días." }
+      - { en: "Today I am working on the login page.", es: "Hoy estoy trabajando en la página de inicio de sesión." }
+      - { en: "The assistant is writing a test now.", es: "El asistente está escribiendo una prueba ahora." }
+      - { en: "It usually gives useful answers.", es: "Normalmente da respuestas útiles." }
+      - { en: "I do not have any problems today.", es: "No tengo ningún problema hoy." }
+    claude: "my friendly team lead in a daily stand-up meeting"
+    mision: "Explain what I do every day with AI tools and what I am doing today."
+  - leccion: a2-ia-02
+    contexto: equipo
+    titulo: "Pairing: teaching a teammate to write a prompt"
+    escena: "You and a new teammate are sitting at the same desk. Her screen shows an empty chat box. She writes 'fix my code' and the answer is bad. She looks at you and says: 'Can you help me, please?'"
+    imagina:
+      - "Mira la pantalla de tu compañera: ¿qué escribió y por qué salió mal?"
+      - "Imagina que señalas la pantalla y le das tres pasos, uno por dedo."
+      - "Dibuja los tres pasos como una receta de cocina."
+    frases:
+      - { en: "First, give the AI a clear example.", es: "Primero, dale a la IA un ejemplo claro." }
+      - { en: "Then ask for a short answer.", es: "Luego pide una respuesta corta." }
+      - { en: "Please check the result before you copy it.", es: "Por favor, revisa el resultado antes de copiarlo." }
+      - { en: "Don't send any passwords in your prompt.", es: "No envíes ninguna contraseña en tu prompt." }
+      - { en: "Explain the problem step by step.", es: "Explica el problema paso a paso." }
+    claude: "a new teammate who has never used an AI tool"
+    mision: "Teach you, step by step, how to write a good prompt."
+  - leccion: a2-qa-01
+    contexto: negocio
+    titulo: "Business: telling the product owner about a bug"
+    escena: "The product owner walks to your desk. He looks worried because a customer called this morning. Behind you, the login page is white. He asks: 'What happened yesterday?'"
+    imagina:
+      - "¿Qué cara tiene el product owner? ¿Qué ves en la pantalla blanca?"
+      - "Pon la historia en una línea de tiempo: ayer por la mañana, al mediodía, por la tarde."
+      - "Dibuja tres viñetas: encontré, informé, se arregló."
+    frases:
+      - { en: "Yesterday I found a bug on the login page.", es: "Ayer encontré un error en la página de inicio de sesión." }
+      - { en: "I typed my password and clicked the button.", es: "Escribí mi contraseña e hice clic en el botón." }
+      - { en: "There was no message on the screen.", es: "No había ningún mensaje en la pantalla." }
+      - { en: "I wrote a report in the afternoon.", es: "Escribí un informe por la tarde." }
+      - { en: "The developer fixed the problem last night.", es: "El desarrollador arregló el problema anoche." }
+    claude: "a worried product owner who is not technical"
+    mision: "Tell you what happened with the login bug, in order and with simple words."
+  - leccion: a2-qa-02
+    contexto: entrevista
+    titulo: "Interview: what should a tester do?"
+    escena: "You are in your first interview in English. The interviewer is smiling. There is a glass of water and a notebook on the table. She asks: 'What should a good tester do before a release?'"
+    imagina:
+      - "Siente la silla, mira a la entrevistadora y respira antes de contestar."
+      - "Imagina una lista en la pared con dos columnas: «must» y «must not»."
+      - "Dibuja un semáforo: verde (can), amarillo (should), rojo (must not)."
+    frases:
+      - { en: "A tester should read the requirements first.", es: "Un tester debería leer primero los requisitos." }
+      - { en: "We must test the app on a mobile phone.", es: "Debemos probar la aplicación en un teléfono móvil." }
+      - { en: "You can't release if an important test fails.", es: "No puedes publicar si falla una prueba importante." }
+      - { en: "Every test case must have an expected result.", es: "Cada caso de prueba debe tener un resultado esperado." }
+      - { en: "I ask questions because I want to understand the user.", es: "Hago preguntas porque quiero entender al usuario." }
+    claude: "a kind interviewer for a junior QA position"
+    mision: "Answer your questions about what a tester must, can and should do."
+  - leccion: a2-backend-01
+    contexto: daily
+    titulo: "Daily: how much data do we have?"
+    escena: "The daily meeting starts. A big screen shows a chart of the server. The line is red and it goes up. A teammate says: 'The server is slow. How many requests do we have?'"
+    imagina:
+      - "Mira la línea roja: ¿cuánto sube? Di el número en voz alta."
+      - "Imagina el servidor como un restaurante: ¿cuántos clientes y cuánta comida hay?"
+      - "Dibuja dos cajas: cosas que se cuentan (users, requests) y cosas que no (data, information)."
+    frases:
+      - { en: "There are a lot of requests this morning.", es: "Hay muchas peticiones esta mañana." }
+      - { en: "The server does not have much memory.", es: "El servidor no tiene mucha memoria." }
+      - { en: "How many users do we have today?", es: "¿Cuántos usuarios tenemos hoy?" }
+      - { en: "There are some errors in the database.", es: "Hay algunos errores en la base de datos." }
+      - { en: "I do not have any information about the problem.", es: "No tengo ninguna información sobre el problema." }
+    claude: "a backend teammate in the daily meeting who asks for numbers"
+    mision: "Describe how much data and how many requests and errors our server has."
+  - leccion: a2-backend-02
+    contexto: equipo
+    titulo: "Tech team: planning a deploy"
+    escena: "It is Thursday afternoon. Four developers are in front of a whiteboard. There is a big calendar on it. Someone writes 'DEPLOY' with a blue marker and asks: 'When do we do it?'"
+    imagina:
+      - "Mira el calendario: pon el dedo en el día y la hora del despliegue."
+      - "Imagina dónde está cada cosa: la copia en la nube, el registro en el servidor."
+      - "Dibuja un reloj (at), un calendario (on) y una caja (in) con un ejemplo cada uno."
+    frases:
+      - { en: "The deploy is on Friday at six in the morning.", es: "El despliegue es el viernes a las seis de la mañana." }
+      - { en: "We make a backup at midnight.", es: "Hacemos una copia de seguridad a medianoche." }
+      - { en: "The logs are in the cloud.", es: "Los registros están en la nube." }
+      - { en: "The server is busy from nine to eleven.", es: "El servidor está ocupado de nueve a once." }
+      - { en: "The API returns an error code at night.", es: "La API devuelve un código de error por la noche." }
+    claude: "a senior developer who is planning a deploy with me"
+    mision: "Agree with you on when and where each step of the deploy happens."
+  - leccion: a2-frontend-01
+    contexto: negocio
+    titulo: "Business: choosing a design with the client"
+    escena: "Two designs of the same page are on the wall. The left one is dark and full of text. The right one is white and simple. The client looks at both and asks: 'Which one is better for my customers?'"
+    imagina:
+      - "Ponte delante de los dos diseños: ¿cuál miras primero y por qué?"
+      - "Imagina a una persona mayor usando cada diseño en el móvil."
+      - "Dibuja los dos diseños y une con flechas lo que es más grande, más rápido o más simple."
+    frases:
+      - { en: "The second layout is simpler than the first one.", es: "El segundo diseño es más simple que el primero." }
+      - { en: "This page is faster on a mobile phone.", es: "Esta página es más rápida en un teléfono móvil." }
+      - { en: "The header is not as big as before.", es: "El encabezado no es tan grande como antes." }
+      - { en: "It is the best option for new users.", es: "Es la mejor opción para usuarios nuevos." }
+      - { en: "The old design is more difficult to read.", es: "El diseño antiguo es más difícil de leer." }
+    claude: "a client who must choose between two page designs"
+    mision: "Compare the two designs and recommend one to you."
+  - leccion: a2-frontend-02
+    contexto: entrevista
+    titulo: "Interview: your plans"
+    escena: "You are in a video interview. The interviewer shares his screen and you see a form with three fields. He says: 'Imagine this is your first task here. What are you going to do?'"
+    imagina:
+      - "Mira el formulario: ¿qué tres campos tiene?"
+      - "Imagina tu primer día en el trabajo: ¿qué vas a hacer a las 9, a las 11 y a las 3?"
+      - "Dibuja el formulario y numera los pasos para construirlo."
+    frases:
+      - { en: "First, I am going to read the requirements.", es: "Primero, voy a leer los requisitos." }
+      - { en: "I am going to build the form with three fields.", es: "Voy a construir el formulario con tres campos." }
+      - { en: "We are going to test it in two browsers.", es: "Vamos a probarlo en dos navegadores." }
+      - { en: "The button is too small, so I will change it now.", es: "El botón es demasiado pequeño, así que lo cambiaré ahora." }
+      - { en: "I will send you the link this afternoon.", es: "Te enviaré el enlace esta tarde." }
+    claude: "an interviewer for a junior frontend position"
+    mision: "Explain my plan to build a form and react to your small changes."

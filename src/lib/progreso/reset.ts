@@ -1,6 +1,6 @@
 import { count, eq, inArray } from 'drizzle-orm';
 import type { Db } from '@/lib/db/client';
-import { users, sessions, progress, respuestas, tarjetas, actividadDiaria, evaluacionIntentos } from '@/lib/db/schema';
+import { users, sessions, progress, respuestas, tarjetas, actividadDiaria, diasEstudio, evaluacionIntentos } from '@/lib/db/schema';
 import { NIVEL_POR_DEFECTO } from './niveles';
 
 type Tx = Parameters<Parameters<Db['transaction']>[0]>[0];
@@ -13,9 +13,10 @@ export type Conteo = {
   actividad_diaria: number;
   sessions: number;
   evaluacion_intentos: number;
+  dias_estudio: number;
 };
 
-const TABLAS = { progress, respuestas, tarjetas, actividad_diaria: actividadDiaria, sessions, evaluacion_intentos: evaluacionIntentos } as const;
+const TABLAS = { progress, respuestas, tarjetas, actividad_diaria: actividadDiaria, sessions, evaluacion_intentos: evaluacionIntentos, dias_estudio: diasEstudio } as const;
 
 async function contar(tx: Tx, ids: string[]): Promise<Conteo> {
   const c = { usuarios: ids.length } as Conteo;

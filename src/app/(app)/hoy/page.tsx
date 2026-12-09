@@ -12,6 +12,8 @@ import { caducaEn } from '@/lib/evaluacion/elegibilidad';
 import { formatoFechaHora } from '@/lib/tiempo/bogota';
 import { caminoDeNivel, getLeccion } from '@/lib/contenido/catalogo';
 import { estadoCamino } from '@/lib/contenido/camino';
+import { cargarDia, proponerDia } from '@/lib/plan/contexto';
+import { EmpezarDia, PlanDelDia } from './plan-del-dia';
 import { Tarjeta } from '@/components/tarjeta';
 import { BarraProgreso } from '@/components/barra-progreso';
 import { EstadoVacioNivel } from '@/components/estado-vacio-nivel';
@@ -27,10 +29,12 @@ export default async function HoyPage() {
   const ahora = new Date();
   const ctxEv = await contextoEvaluacion(db, { userId: u.userId, nivelInicial: u.nivelInicial }, nivel, ahora);
   const ev = ctxEv.elegibilidad;
-  const [datos, pendientes, completados] = await Promise.all([
+  const [datos, pendientes, completados, dia, { propuesta }] = await Promise.all([
     datosSemana(db, u.userId, ahora),
     contarPendientes(db, u.userId, ahora),
     itemsCompletados(db, u.userId, nivel),
+    cargarDia(db, u.userId, ahora),
+    proponerDia(db, { userId: u.userId, nivelInicial: u.nivelInicial }, ahora),
   ]);
   const r = resumenSemana(datos);
   const camino = caminoDeNivel(nivel);
@@ -42,6 +46,8 @@ export default async function HoyPage() {
     <div className="flex flex-col gap-4">
       <h1 className="text-2xl font-bold">Hoy</h1>
 
+      {dia ? <PlanDelDia d={dia} metaMin={datos.metaDiariaMin} /> : propuesta && <EmpezarDia propuesta={propuesta} metaMin={datos.metaDiariaMin} />}
+
       {(ev.tipo === 'puede' || ev.tipo === 'reanudar') && (
         <Tarjeta aria-labelledby="h-eval-hoy">
           <h2 id="h-eval-hoy" className="text-lg font-semibold">{ev.tipo === 'puede' ? `Ya puedes presentar la evaluación de ${nivel}` : `Tienes la evaluación de ${nivel} a medias`}</h2>
@@ -52,6 +58,7 @@ export default async function HoyPage() {
 
       <Tarjeta aria-labelledby="h-meta">
         <h2 id="h-meta" className="text-lg font-semibold">Meta de hoy</h2>
+        <p className="text-sm text-texto-suave">Tiempo medido dentro de la app</p>
         <div className="mt-3">
           <BarraProgreso valor={r.metaHoyPct} etiqueta="Progreso de la meta de hoy" />
         </div>
@@ -82,7 +89,7 @@ export default async function HoyPage() {
 
       {camino.length === 0 ? (
         <EstadoVacioNivel nivel={nivel} />
-      ) : siguiente ? (
+      ) : dia ? null : siguiente ? (
         <Tarjeta aria-labelledby="h-siguiente">
           <h2 id="h-siguiente" className="text-lg font-semibold">Siguiente lección</h2>
           <p className="mt-1 font-medium">{siguiente.titulo}</p>

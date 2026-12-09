@@ -8,6 +8,12 @@ https://app-ingles-mauve.vercel.app
 
 El acceso es solo por invitación: no hay registro abierto.
 
+## Plan de estudio diario
+
+«Hoy» guía jornadas de 1 a 8 horas. Cada día trabaja un tema con tareas que se tachan: repaso de palabras y de temas anteriores, lección, visualización de una situación real (daily, equipo técnico, negocio o entrevista), explicación «como a un niño», escucha, dictado, entrevista, conversación con Claude y evaluación de cierre (80 % para aprobar). Cada 6 temas aprobados toca una evaluación semanal.
+
+La conversación ocurre en claude.ai con la cuenta de cada persona: la app solo prepara el mensaje, sin API ni coste. Las situaciones viven en `content/situaciones/` (una por lección). Diseño: `docs/superpowers/specs/2026-12-09-plan-8-horas-design.md`.
+
 ## Stack
 
 - Next.js 16 (App Router) y React 19, Tailwind CSS 4, TypeScript.

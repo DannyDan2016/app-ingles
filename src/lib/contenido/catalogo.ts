@@ -1,6 +1,6 @@
 import 'server-only';
 import { catalogo } from '@/content/generado/catalogo';
-import type { EntradaGlosario, Ejercicio, Evaluacion, Leccion, Nivel, PreguntaEntrevista, Shadowing, Tema, Tramo } from './esquema';
+import type { EntradaGlosario, Ejercicio, Evaluacion, Leccion, Nivel, PreguntaEntrevista, Shadowing, Situacion, Tema, Tramo } from './esquema';
 import type { ItemCamino } from './camino';
 
 const lecciones = new Map(catalogo.lecciones.map((l) => [l.id, l]));
@@ -37,5 +37,8 @@ const preguntasPorId = new Map(catalogo.entrevistas.map((p) => [p.id, p]));
 const shadowingPorId = new Map(catalogo.shadowing.map((s) => [s.id, s]));
 export const preguntasEntrevista = (): PreguntaEntrevista[] => catalogo.entrevistas;
 export const getPreguntaEntrevista = (id: string): PreguntaEntrevista | undefined => preguntasPorId.get(id);
+const situacionPorLeccion = new Map(catalogo.situaciones.map((s) => [s.leccion, s]));
+export const getSituacion = (leccionId: string): Situacion | undefined => situacionPorLeccion.get(leccionId);
+export const todasLasLecciones = (): Leccion[] => catalogo.lecciones;
 export const setsShadowing = (): Shadowing[] => catalogo.shadowing;
 export const getShadowing = (id: string): Shadowing | undefined => shadowingPorId.get(id);

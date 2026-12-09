@@ -10,6 +10,7 @@ import { historial } from '@/lib/evaluacion/evaluacion.repo';
 import { caducado } from '@/lib/evaluacion/elegibilidad';
 import { formatoFechaHora } from '@/lib/tiempo/bogota';
 import { COOKIE_TEMA, temaDesdeCookie, type TemaUI } from '@/lib/tema';
+import { METAS, etiquetaMeta } from '@/lib/progreso/metas';
 import { Boton } from '@/components/boton';
 import { Tarjeta } from '@/components/tarjeta';
 import { MetricasSemana, SemanaActiva } from '@/components/metricas-semana';
@@ -26,7 +27,6 @@ const CAJAS = [
   { caja: 4, texto: 'en 14 días' },
   { caja: 5, texto: 'en 30 días' },
 ] as const;
-const METAS = [5, 10, 15] as const;
 const TEMAS: { valor: TemaUI; etiqueta: string }[] = [
   { valor: 'claro', etiqueta: 'Claro' },
   { valor: 'oscuro', etiqueta: 'Oscuro' },
@@ -86,7 +86,7 @@ export default async function PerfilPage() {
             {METAS.map((m) => (
               <label key={m} className="flex min-h-11 items-center gap-3">
                 <input type="radio" name="meta" value={m} defaultChecked={m === datos.metaDiariaMin} className="size-5" />
-                {m} minutos
+                {etiquetaMeta(m)}
               </label>
             ))}
           </fieldset>

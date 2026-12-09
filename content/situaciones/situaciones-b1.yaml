@@ -1,0 +1,132 @@
+tipo: situaciones
+nivel: B1
+revisado: false
+situaciones:
+  - leccion: b1-ia-01
+    contexto: daily
+    titulo: "Daily: progress with the model"
+    escena: "It is Wednesday and the team is standing around a screen. The accuracy chart has gone up since Monday, but the last bar is yellow. Your manager points at it and asks: 'Have you finished the training yet?'"
+    imagina:
+      - "Mira la gráfica: ¿dónde estaba el lunes y dónde está hoy?"
+      - "Imagina una lista con tres marcas: ya hecho, recién hecho y aún no."
+      - "Dibuja la barra amarilla y escribe al lado qué ha pasado desde el lunes."
+    frases:
+      - { en: "We have already cleaned the dataset.", es: "Ya hemos limpiado el conjunto de datos." }
+      - { en: "The accuracy has improved since Monday.", es: "La precisión ha mejorado desde el lunes." }
+      - { en: "I haven't finished the report yet.", es: "Todavía no he terminado el informe." }
+      - { en: "We have just started a new training.", es: "Acabamos de empezar un nuevo entrenamiento." }
+      - { en: "I have worked with this model for two weeks.", es: "He trabajado con este modelo durante dos semanas." }
+    claude: "my engineering manager in the daily meeting"
+    mision: "Report what we have done, what we have just started and what we haven't finished yet."
+  - leccion: b1-ia-02
+    contexto: equipo
+    titulo: "Tech team: why the AI gives bad answers"
+    escena: "Your team is looking at a chat window full of strange answers. One answer invents a function that does not exist. A developer laughs and another one is annoyed. They ask you: 'What happens if we change the prompt?'"
+    imagina:
+      - "Lee en tu cabeza la respuesta inventada: ¿qué función no existe?"
+      - "Imagina dos tuberías: por una entra poco contexto y por la otra mucho. ¿Qué sale de cada una?"
+      - "Dibuja una flecha causa → efecto para cada frase con «if»."
+    frases:
+      - { en: "If you give more context, the answer improves.", es: "Si das más contexto, la respuesta mejora." }
+      - { en: "If the prompt is vague, the model will make assumptions.", es: "Si el prompt es vago, el modelo hará suposiciones." }
+      - { en: "The output won't be reliable unless we verify it.", es: "El resultado no será fiable a menos que lo verifiquemos." }
+      - { en: "If we add a template, the format will be the same every time.", es: "Si añadimos una plantilla, el formato será el mismo cada vez." }
+      - { en: "If it invents a source, we will refine the prompt.", es: "Si inventa una fuente, refinaremos el prompt." }
+    claude: "a skeptical developer who does not trust AI tools"
+    mision: "Explain to you what happens if we change the prompt and how we will check the answers."
+  - leccion: b1-qa-01
+    contexto: negocio
+    titulo: "Business: explaining a crash to a client"
+    escena: "You are on a call with a client. She was showing the app to her boss when it crashed. Her voice is serious. You have the test notes open in front of you. She says: 'Please tell me exactly what happened.'"
+    imagina:
+      - "Escucha el tono de la clienta. ¿Qué necesita oír primero?"
+      - "Pon dos carriles: lo que estaba pasando (largo) y lo que pasó de golpe (corto)."
+      - "Dibuja el momento exacto del fallo como una foto y describe el fondo."
+    frases:
+      - { en: "While I was testing the payment page, the app crashed.", es: "Mientras estaba probando la página de pago, la aplicación se cayó." }
+      - { en: "The server was restarting when you opened the report.", es: "El servidor se estaba reiniciando cuando abriste el informe." }
+      - { en: "We were investigating the problem when you called.", es: "Estábamos investigando el problema cuando llamaste." }
+      - { en: "I reproduced the defect three times yesterday.", es: "Reproduje el defecto tres veces ayer." }
+      - { en: "We found a workaround while the team was fixing it.", es: "Encontramos una solución temporal mientras el equipo lo arreglaba." }
+    claude: "an unhappy client who wants a clear explanation, not technical words"
+    mision: "Tell you what was happening when the app crashed and calm you down."
+  - leccion: b1-qa-02
+    contexto: entrevista
+    titulo: "Interview: describing a test pipeline"
+    escena: "The interviewer gives you a marker and points at a whiteboard. 'Draw your test pipeline,' she says, 'and tell me what happens when a developer opens a pull request.' The room is quiet."
+    imagina:
+      - "Toma el marcador: ¿cuál es la primera caja que dibujas?"
+      - "Recorre la tubería como si fueras el código: ¿qué te hacen en cada caja?"
+      - "Dibuja la tubería completa y escribe un verbo en pasiva en cada caja."
+    frases:
+      - { en: "The tests are run every night.", es: "Las pruebas se ejecutan todas las noches." }
+      - { en: "The pipeline is triggered by every pull request.", es: "El pipeline se activa con cada pull request." }
+      - { en: "The flaky test was fixed last week.", es: "La prueba inestable se arregló la semana pasada." }
+      - { en: "The results are sent to the team by email.", es: "Los resultados se envían al equipo por correo." }
+      - { en: "Two old scripts were removed yesterday.", es: "Ayer se eliminaron dos scripts antiguos." }
+    claude: "a technical interviewer for a QA automation position"
+    mision: "Describe my test pipeline and answer your follow-up questions."
+  - leccion: b1-backend-01
+    contexto: daily
+    titulo: "Daily: the service that stores orders"
+    escena: "A new developer joined the team today. In the daily, she hears the names of five services and looks lost. On the screen there is a diagram with boxes and arrows. She asks: 'Sorry, what does each box do?'"
+    imagina:
+      - "Mira el diagrama: elige tres cajas y ponles nombre."
+      - "Imagina cada servicio como una persona de una tienda: quién cobra, quién guarda, quién revisa."
+      - "Dibuja las tres cajas y completa: «This is the service that…»."
+    frases:
+      - { en: "This is the service that stores the orders.", es: "Este es el servicio que guarda los pedidos." }
+      - { en: "The cache is the place where we keep recent data.", es: "La caché es el lugar donde guardamos los datos recientes." }
+      - { en: "Laura is the developer who wrote the query.", es: "Laura es la desarrolladora que escribió la consulta." }
+      - { en: "We need an index which makes the search faster.", es: "Necesitamos un índice que haga la búsqueda más rápida." }
+      - { en: "I am working on the code that validates the payload.", es: "Estoy trabajando en el código que valida el payload." }
+    claude: "a new developer on my team who is lost in the architecture"
+    mision: "Explain to you what each service does and who works on it."
+  - leccion: b1-backend-02
+    contexto: equipo
+    titulo: "Tech team: solving a bottleneck"
+    escena: "It is the first day of a big sale. The orders are arriving faster than the system can process them. In the meeting room, a graph shows a long orange line: the queue. The architect asks: 'What do you suggest?'"
+    imagina:
+      - "Imagina una autopista con un solo peaje: ¿dónde está el atasco?"
+      - "Ahora añade una cola y más cabinas: ¿qué cambia?"
+      - "Dibuja el antes y el después, y escribe para qué sirve cada pieza nueva."
+    frases:
+      - { en: "We use a queue to avoid losing messages.", es: "Usamos una cola para evitar perder mensajes." }
+      - { en: "I suggest adding a load balancer.", es: "Sugiero añadir un balanceador de carga." }
+      - { en: "Using a cache helps to reduce the latency.", es: "Usar una caché ayuda a reducir la latencia." }
+      - { en: "We should avoid blocking the main service.", es: "Deberíamos evitar bloquear el servicio principal." }
+      - { en: "We monitor the system to find the bottleneck.", es: "Monitorizamos el sistema para encontrar el cuello de botella." }
+    claude: "a software architect who wants good reasons for every change"
+    mision: "Suggest a solution for the bottleneck and explain the purpose of each part."
+  - leccion: b1-frontend-01
+    contexto: negocio
+    titulo: "Business: why we are changing the website"
+    escena: "You are presenting to the sales team. The first slide shows the company website in 2012: tiny text and a lot of tables. People laugh. The second slide shows the new one. The sales director asks: 'Why did we need to change it?'"
+    imagina:
+      - "Mira la web de 2012: ¿qué colores y qué letras tiene?"
+      - "Imagina a un cliente usándola en el móvil antes y ahora."
+      - "Dibuja dos columnas, «antes» y «ahora», con tres diferencias."
+    frases:
+      - { en: "We used to build every page by hand.", es: "Antes construíamos cada página a mano." }
+      - { en: "Customers used to call us because the menu was confusing.", es: "Los clientes solían llamarnos porque el menú era confuso." }
+      - { en: "Now we build small components and reuse them.", es: "Ahora construimos componentes pequeños y los reutilizamos." }
+      - { en: "The site didn't use to work on mobile phones.", es: "El sitio antes no funcionaba en teléfonos móviles." }
+      - { en: "We would wait two weeks for a small change.", es: "Solíamos esperar dos semanas por un cambio pequeño." }
+    claude: "a sales director who does not understand why the website changed"
+    mision: "Compare the old website with the new one and explain why the change is good for sales."
+  - leccion: b1-frontend-02
+    contexto: entrevista
+    titulo: "Interview: what would you improve?"
+    escena: "The interviewer opens the company's app on a big screen. It takes six seconds to load and everything is very bright. He smiles and says: 'Be honest. If you worked here, what would you change?'"
+    imagina:
+      - "Cuenta seis segundos en silencio: así espera un usuario."
+      - "Imagina la misma app en tus manos, ya mejorada. ¿Qué es lo primero que notas?"
+      - "Dibuja la pantalla y marca tres mejoras con «I would…»."
+    frases:
+      - { en: "If I worked here, I would improve the performance first.", es: "Si trabajara aquí, mejoraría primero el rendimiento." }
+      - { en: "If we had more time, we would add dark mode.", es: "Si tuviéramos más tiempo, añadiríamos el modo oscuro." }
+      - { en: "If I were you, I would load the images later.", es: "Si yo fuera tú, cargaría las imágenes más tarde." }
+      - { en: "You should remove the deprecated library.", es: "Deberías eliminar la librería obsoleta." }
+      - { en: "The bundle would be smaller if we removed that animation.", es: "El paquete sería más pequeño si quitáramos esa animación." }
+    claude: "an interviewer who asks hypothetical questions about a slow web app"
+    mision: "Explain what I would change in your app and why."

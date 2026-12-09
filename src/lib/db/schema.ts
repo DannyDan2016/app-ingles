@@ -15,7 +15,7 @@ export const users = pgTable('users', {
   nivelInicial: nivelEnum('nivel_inicial'),
   createdAt: ts('created_at').notNull().defaultNow(),
   metaDiariaMin: smallint('meta_diaria_min').notNull().default(10),
-}, (t) => [check('users_meta_diaria', sql`${t.metaDiariaMin} in (5, 10, 15)`)]);
+}, (t) => [check('users_meta_diaria', sql`${t.metaDiariaMin} in (5, 10, 15, 30, 60, 120, 240, 360, 480)`)]);
 
 export const invites = pgTable('invites', {
   id: uuid('id').primaryKey().defaultRandom(),
@@ -105,7 +105,37 @@ export const actividadDiaria = pgTable(
     ventanaInicio: ts('ventana_inicio'),
     ventanaN: smallint('ventana_n').notNull().default(0),
   },
-  (t) => [primaryKey({ columns: [t.userId, t.fecha] }), check('actividad_segundos', sql`${t.segundos} between 0 and 14400`)],
+  (t) => [primaryKey({ columns: [t.userId, t.fecha] }), check('actividad_segundos', sql`${t.segundos} between 0 and 57600`)],
+);
+
+/** Plan de estudio: un día = un tema (lección) o la evaluación semanal. */
+export const diasEstudio = pgTable(
+  'dias_estudio',
+  {
+    userId: uuid('user_id').notNull().references(() => users.id, { onDelete: 'cascade' }),
+    fecha: date('fecha', { mode: 'string' }).notNull(),
+    tipo: text('tipo', { enum: ['tema', 'semanal'] }).notNull(),
+    nivel: nivelEnum('nivel').notNull(),
+    /** Null solo en la semanal. */
+    leccionId: text('leccion_id'),
+    /** Ids de las tareas tachadas. */
+    hechas: text('hechas').array().notNull().default(sql`'{}'::text[]`),
+    escena: text('escena').notNull().default(''),
+    explicacion: text('explicacion').notNull().default(''),
+    escritura: text('escritura').notNull().default(''),
+    correcciones: text('correcciones').notNull().default(''),
+    notaTest: smallint('nota_test'),
+    notaDictado: smallint('nota_dictado'),
+    notaClaude: smallint('nota_claude'),
+    /** Lecciones con fallos en el último cierre: vuelven en el repaso de temas. */
+    fallos: text('fallos').array().notNull().default(sql`'{}'::text[]`),
+    cerradoAt: ts('cerrado_at'),
+  },
+  (t) => [
+    primaryKey({ columns: [t.userId, t.fecha] }),
+    check('dias_estudio_tipo', sql`(${t.tipo} = 'tema' and ${t.leccionId} is not null) or (${t.tipo} = 'semanal' and ${t.leccionId} is null)`),
+    check('dias_estudio_notas', sql`${t.notaTest} between 0 and 100 and ${t.notaDictado} between 0 and 100 and ${t.notaClaude} between 0 and 100`),
+  ],
 );
 
 export const estadoIntentoEnum = pgEnum('estado_intento', ['en_curso', 'aprobado', 'suspendido', 'caducado']);
