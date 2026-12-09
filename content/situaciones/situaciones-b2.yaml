@@ -1,0 +1,132 @@
+tipo: situaciones
+nivel: B2
+revisado: true
+situaciones:
+  - leccion: b2-ia-01
+    contexto: daily
+    titulo: "Daily: the model failed last night"
+    escena: "Last night the support bot told forty customers that their orders were free. This morning the daily is longer than usual and nobody is smiling. The logs are on the screen. The team lead asks: 'Any idea what could have caused this?'"
+    imagina:
+      - "Ponte como detective: ¿qué tres pistas ves en los registros?"
+      - "Ordena las causas en una regla de 0 a 100 % de certeza."
+      - "Dibuja un tablero de detective con hilos entre pistas y causas."
+    frases:
+      - { en: "The model must have overfitted to the old data.", es: "El modelo debe de haberse sobreajustado a los datos antiguos." }
+      - { en: "A customer might have used a prompt injection.", es: "Un cliente podría haber usado una inyección de prompt." }
+      - { en: "It can't have been the benchmark.", es: "No puede haber sido el benchmark." }
+      - { en: "We should have checked the drift last week.", es: "Deberíamos haber revisado la deriva la semana pasada." }
+      - { en: "Someone may have changed the guardrails.", es: "Puede que alguien haya cambiado los guardrails." }
+    claude: "a team lead who wants to understand last night's AI incident"
+    mision: "Discuss the possible causes with you and say how certain I am about each one."
+  - leccion: b2-ia-02
+    contexto: equipo
+    titulo: "Tech team: should we adopt this AI tool?"
+    escena: "Half of the team wants the new AI tool and the other half is worried. There are two columns on the whiteboard: benefits and risks. The discussion is getting loud. The tech lead turns to you: 'You've tested it. What's your recommendation?'"
+    imagina:
+      - "Mira las dos columnas: ¿cuál es más larga?"
+      - "Imagina a una persona de cada lado y lo que le preocupa."
+      - "Dibuja una balanza y pon un argumento en cada plato."
+    frases:
+      - { en: "Although the tool is powerful, it needs human oversight.", es: "Aunque la herramienta es potente, necesita supervisión humana." }
+      - { en: "Despite its limitations, it tends to save time.", es: "A pesar de sus limitaciones, suele ahorrar tiempo." }
+      - { en: "It is expected to reduce the cost of support.", es: "Se espera que reduzca el coste del soporte." }
+      - { en: "Some answers appear to be correct even though they are not.", es: "Algunas respuestas parecen correctas aunque no lo son." }
+      - { en: "Adoption is likely to be slow, whereas the risk is immediate.", es: "Es probable que la adopción sea lenta, mientras que el riesgo es inmediato." }
+    claude: "a tech lead who wants a balanced recommendation, not hype"
+    mision: "Recommend whether to adopt the tool, recognizing both the benefits and the limits."
+  - leccion: b2-qa-01
+    contexto: negocio
+    titulo: "Business: postmortem with stakeholders"
+    escena: "The payment system was down for two hours on Friday. Now you are in a room with the finance director and the head of sales. There is a timeline on the wall with red notes. The finance director says: 'I don't want names. I want to know how we avoid this next time.'"
+    imagina:
+      - "Recorre la línea de tiempo: ¿en qué nota roja se habría podido parar todo?"
+      - "Imagina el mismo viernes, pero con esa prueba hecha. ¿Qué cambia?"
+      - "Dibuja dos finales de la historia: el real y el que habría pasado."
+    frases:
+      - { en: "If we had tested the edge case, the incident wouldn't have happened.", es: "Si hubiéramos probado el caso límite, el incidente no habría ocurrido." }
+      - { en: "We should have involved the stakeholders earlier.", es: "Deberíamos haber involucrado antes a los stakeholders." }
+      - { en: "We shouldn't have skipped the exploratory session.", es: "No deberíamos habernos saltado la sesión exploratoria." }
+      - { en: "The rollback would have been faster if we had practiced it.", es: "El rollback habría sido más rápido si lo hubiéramos practicado." }
+      - { en: "The goal of this meeting is to learn, not to blame anyone.", es: "El objetivo de esta reunión es aprender, no culpar a nadie." }
+    claude: "a finance director in a blameless postmortem, who cares about money and risk"
+    mision: "Explain what would have prevented the incident and propose two improvements."
+  - leccion: b2-qa-02
+    contexto: entrevista
+    titulo: "Interview: tell me about a decision you made"
+    escena: "It is the final interview. The QA manager closes her laptop and leans forward. 'Forget the CV,' she says. 'Tell me about a meeting where the team disagreed about testing. Who said what, and what did you decide?'"
+    imagina:
+      - "Vuelve a una reunión real: ¿en qué lugar de la mesa estabas y quién hablaba más?"
+      - "Pon un globo de diálogo a cada persona y luego cuéntalo en estilo indirecto."
+      - "Dibuja la mesa vista desde arriba con los nombres y su postura."
+    frases:
+      - { en: "The developer suggested moving the tests earlier in the process.", es: "El desarrollador sugirió mover las pruebas antes en el proceso." }
+      - { en: "The manager insisted on adding a quality gate.", es: "La gerente insistió en añadir un quality gate." }
+      - { en: "I warned them not to release without a smoke test.", es: "Les advertí que no publicaran sin un smoke test." }
+      - { en: "Having run the suite, we decided to release.", es: "Tras ejecutar la suite, decidimos publicar." }
+      - { en: "He admitted relying too much on end-to-end tests.", es: "Admitió que dependía demasiado de las pruebas end-to-end." }
+    claude: "a QA manager in a final interview who digs into real stories"
+    mision: "Tell you about a disagreement on testing, who said what, and what we decided."
+  - leccion: b2-backend-01
+    contexto: daily
+    titulo: "Daily: the slow query"
+    escena: "The daily starts with a screenshot: one query took eleven seconds. Everybody knows that table. Two years ago, someone decided not to add an index 'for now'. The team lead sighs and asks: 'What's the real story here?'"
+    imagina:
+      - "Imagina una biblioteca sin catálogo: así busca la base de datos sin índice."
+      - "Viaja dos años atrás, a la decisión. ¿Qué le dirías al equipo?"
+      - "Dibuja una flecha del pasado al presente: decisión → consecuencia de hoy."
+    frases:
+      - { en: "If we had added an index, the query would be faster now.", es: "Si hubiéramos añadido un índice, la consulta sería más rápida ahora." }
+      - { en: "I wish we had used a read replica.", es: "Ojalá hubiéramos usado una réplica de lectura." }
+      - { en: "If the endpoint were idempotent, we wouldn't have created duplicates.", es: "Si el endpoint fuera idempotente, no habríamos creado duplicados." }
+      - { en: "If only we had planned the migration better.", es: "Ojalá hubiéramos planificado mejor la migración." }
+      - { en: "Today I am going to review the query plan.", es: "Hoy voy a revisar el plan de la consulta." }
+    claude: "a team lead who wants the history behind a slow database query"
+    mision: "Explain the past decision, its effect today and what I will do next."
+  - leccion: b2-backend-02
+    contexto: equipo
+    titulo: "Tech team: the reliability roadmap"
+    escena: "A long paper roadmap covers the whole wall, from January to December. You are holding the sticky notes. The team is watching you. The head of engineering asks: 'Where will we be by the end of the third quarter?'"
+    imagina:
+      - "Camina junto a la pared: párate en septiembre y mira hacia atrás. ¿Qué está ya hecho?"
+      - "Imagina un día normal del próximo año: ¿qué estará haciendo cada persona?"
+      - "Dibuja la línea del año con tres hitos y quién se encarga de cada uno."
+    frases:
+      - { en: "By the end of the quarter, we will have moved to canary releases.", es: "Para el final del trimestre, nos habremos pasado a las canary releases." }
+      - { en: "This time next month, we will be testing the failover.", es: "El mes que viene a estas alturas, estaremos probando el failover." }
+      - { en: "We will have the vendor increase the quota.", es: "Haremos que el proveedor aumente la cuota." }
+      - { en: "By June, the team will have defined an SLO for each service.", es: "Para junio, el equipo habrá definido un SLO para cada servicio." }
+      - { en: "I will get someone to review the tracing.", es: "Conseguiré que alguien revise el tracing." }
+    claude: "a head of engineering who questions every date in the roadmap"
+    mision: "Present the reliability plan with its milestones and delegate the actions."
+  - leccion: b2-frontend-01
+    contexto: negocio
+    titulo: "Business: defending accessibility"
+    escena: "The marketing director wants a huge video on the home page. You have just seen a blind user trying the prototype with a screen reader: she could not find the 'Buy' button. The director says: 'Convince me in two minutes.'"
+    imagina:
+      - "Cierra los ojos e intenta encontrar el botón «Comprar» solo con el oído."
+      - "Imagina la cara de la directora cuando le cuentas esa prueba."
+      - "Dibuja el argumento como una pirámide: lo más importante arriba."
+    frases:
+      - { en: "What matters most is that everyone can buy.", es: "Lo que más importa es que todos puedan comprar." }
+      - { en: "Not only does the page load faster, but it also sells more.", es: "La página no solo carga más rápido, sino que también vende más." }
+      - { en: "It is the video that slows down the first render.", es: "Es el video lo que ralentiza el primer render." }
+      - { en: "Never should we hide the main button from a screen reader.", es: "Nunca deberíamos ocultar el botón principal a un lector de pantalla." }
+      - { en: "What we need is a better contrast ratio.", es: "Lo que necesitamos es una mejor relación de contraste." }
+    claude: "a marketing director who loves big videos and has only two minutes"
+    mision: "Convince you to choose performance and accessibility, with strong arguments."
+  - leccion: b2-frontend-02
+    contexto: entrevista
+    titulo: "Interview: walk me through your pull request"
+    escena: "The interviewer shares one of your own pull requests on the screen. It changes thirty files. 'This one,' he says, 'is interesting. Walk me through it as if I had never seen the project.'"
+    imagina:
+      - "Mira tu propio código en la pantalla: ¿qué archivo abres primero?"
+      - "Imagina que cada componente es una persona: preséntala con un dato extra."
+      - "Dibuja el mapa del cambio: qué se quitó, qué se añadió y a quién afecta."
+    frases:
+      - { en: "The button component, which was written in 2019, needed a refactor.", es: "El componente del botón, que se escribió en 2019, necesitaba un refactor." }
+      - { en: "Maya, who leads the platform team, approved the change.", es: "Maya, que dirige el equipo de plataforma, aprobó el cambio." }
+      - { en: "The removal of the old API is a breaking change.", es: "La eliminación de la API antigua es un breaking change." }
+      - { en: "The design system, which forty pages use, stays backward compatible.", es: "El sistema de diseño, que usan cuarenta páginas, sigue siendo compatible con versiones anteriores." }
+      - { en: "The reduction of tech debt was the main goal.", es: "La reducción de la deuda técnica fue el objetivo principal." }
+    claude: "a senior frontend interviewer who reviews my pull request with me"
+    mision: "Walk you through my pull request and defend my decisions."

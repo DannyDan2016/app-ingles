@@ -2,7 +2,8 @@ import { sql } from 'drizzle-orm';
 import type { Db } from '@/lib/db/client';
 import { actividadDiaria } from '@/lib/db/schema';
 
-export const MAX_SEGUNDOS_DIA = 14_400;
+/** 16 h: el plan de estudio llega a 8 h y deja margen. */
+export const MAX_SEGUNDOS_DIA = 57_600;
 /** Rate limit por usuario: como máximo N envíos aceptados por ventana (el cliente envía ~1 cada 2 min). */
 export const VENTANA_ACTIVIDAD_S = 60;
 export const MAX_ENVIOS_VENTANA = 20;

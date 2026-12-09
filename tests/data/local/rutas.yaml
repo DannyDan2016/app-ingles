@@ -8,6 +8,12 @@ protegidas:
   - { ruta: /evaluacion/A2/resultado/00000000-0000-4000-8000-000000000000, tipo: pagina }
   - { ruta: /leccion/demo-01, tipo: pagina }
   - { ruta: /repaso, tipo: pagina }
+  - { ruta: /plan/temas, tipo: pagina }
+  - { ruta: /plan/repaso, tipo: pagina }
+  - { ruta: /plan/escribir/explicacion, tipo: pagina }
+  - { ruta: /plan/dictado, tipo: pagina }
+  - { ruta: /plan/claude, tipo: pagina }
+  - { ruta: /plan/cierre, tipo: pagina }
   - { ruta: /escuchar, tipo: pagina }
   - { ruta: /entrevistas, tipo: pagina }
   - { ruta: /entrevistas/ent-qa-demo-01, tipo: pagina }

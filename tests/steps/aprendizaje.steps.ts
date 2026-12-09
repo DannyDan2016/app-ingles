@@ -321,3 +321,84 @@ Then('el camino de {string} indica cuándo reintentar', async ({ page }, nivel: 
   await page.goto(`/camino/${nivel}`);
   await expect(page.getByText(/Podrás reintentarla desde el/)).toBeVisible();
 });
+
+// --- Plan del día (lección demo-01 y su situación de content/_demo) ------------------------------------
+
+const FRASES_DEMO: Record<string, string> = {
+  'Hago un commit pequeño todos los días.': 'I make a small commit every day.',
+  'Ella hace una revisión.': 'She does a review.',
+  'Fusionamos la rama.': 'We merge the branch.',
+};
+const irAlPlan = (page: Page) => page.goto('/hoy');
+const tareaDelPlan = (page: Page, nombre: string) => page.getByRole('region', { name: 'Plan de estudio de hoy' }).getByRole('listitem').filter({ has: page.getByRole('link', { name: nombre, exact: true }) });
+
+When('inicio mi día de {string}', async ({ page }, horas: string) => {
+  await page.getByLabel('¿Cuánto vas a estudiar hoy?').selectOption({ label: horas });
+  await page.getByRole('button', { name: 'Iniciar mi día' }).click();
+  await expect(tareaDelPlan(page, 'Estudia el tema de hoy')).toBeVisible();
+});
+
+When('tacho la tarea {string}', async ({ page }, nombre: string) => {
+  await page.getByRole('button', { name: `Tachar: ${nombre}`, exact: true }).click();
+});
+
+Then('la tarea {string} queda tachada', async ({ page }, nombre: string) => {
+  if (!page.url().endsWith('/hoy')) await irAlPlan(page);
+  await expect(tareaDelPlan(page, nombre)).toContainText('(hecha)');
+});
+
+When('explico el tema como a un niño', async ({ page }) => {
+  await tareaDelPlan(page, 'Explícalo como a un niño').getByRole('link').click();
+  await page.getByLabel('Tu explicación en inglés').fill('A commit is like a photo of your toys. '.repeat(6));
+  await page.getByRole('button', { name: 'Guardar' }).click();
+  await expect(page.getByText('Guardado y tachado en tu plan.')).toBeVisible();
+});
+
+When('completo el dictado escribiendo bien las frases', async ({ page }) => {
+  await page.goto('/plan/dictado');
+  for (const frase of Object.values(FRASES_DEMO)) {
+    await page.getByLabel('Escribe lo que oyes').fill(frase);
+    await page.getByRole('button', { name: 'Corregir' }).click();
+    await page.getByRole('button', { name: /Siguiente frase|Terminar dictado/ }).click();
+  }
+  await expect(page.getByText('Dictado: 100 %')).toBeVisible();
+});
+
+When('guardo una nota de {int} en la conversación con Claude', async ({ page }, nota: number) => {
+  await page.goto('/plan/claude');
+  await expect(page.getByLabel('Mensaje para Claude')).toHaveValue(/A commit is like a photo of your toys/);
+  await page.getByLabel('Nota que te dio Claude (0 a 100)').fill(String(nota));
+  await page.getByRole('button', { name: 'Guardar resultado' }).click();
+  await expect(page.getByText('Guardado y tachado en tu plan.')).toBeVisible();
+});
+
+When('estudio la lección del plan', async ({ page, leccion: l }) => {
+  await irAlPlan(page);
+  await tareaDelPlan(page, 'Estudia el tema de hoy').getByRole('link').click();
+  await l.pulsar(l.continuar());
+  await l.pulsar(l.saltarVideo());
+  await ejerciciosDemo01(l);
+  await expect(page.getByText('Tu progreso está guardado.')).toBeVisible();
+});
+
+When('hago la evaluación del día sin fallos', async ({ page, leccion: l }) => {
+  await page.goto('/plan/cierre');
+  for (let i = 1; i <= 8; i++) {
+    await expect(l.posicion(`Pregunta ${i} de 8`)).toBeVisible();
+    const enunciado = (await page.locator('#enunciado').textContent()) ?? '';
+    const es = /«(.+)»/.exec(enunciado)?.[1];
+    if (es) await page.getByLabel('Tu frase en inglés').fill(FRASES_DEMO[es]);
+    else if (enunciado.startsWith('What does Leo')) await l.opcion('A branch').check();
+    else if (enunciado === 'Completa la frase.') await l.respuesta().fill('commit');
+    else if (enunciado === 'Ordena la frase.') for (const p of ['They', 'merge', 'the', 'branch']) await l.pieza(p).click();
+    else if (enunciado.startsWith('Empareja')) for (const [a, b] of [['commit', 'confirmación'], ['branch', 'rama'], ['review', 'revisión']]) await l.selectorDe(a).selectOption({ label: b });
+    else await l.opcion('Verdadero').check();
+    await page.getByRole('button', { name: i < 8 ? 'Siguiente' : 'Entregar', exact: true }).click();
+  }
+  await expect(page.getByRole('heading', { name: 'Tu nota: 100 %' })).toBeVisible();
+});
+
+Then('el tema {string} aparece aprobado en mi avance por temas', async ({ page }, titulo: string) => {
+  await page.goto('/plan/temas');
+  await expect(page.getByRole('listitem').filter({ hasText: titulo })).toContainText('100 % aprobado');
+});

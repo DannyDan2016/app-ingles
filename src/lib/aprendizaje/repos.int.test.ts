@@ -87,12 +87,12 @@ describe('registrarRespuestaConTarjetas (atómico)', () => {
 });
 
 describe('actividad', () => {
-  it('suma por día con tope de 4 h', async () => {
+  it('suma por día con tope de 16 h', async () => {
     await sumarActividad(testDb, userId, '2026-10-07', 600);
     await sumarActividad(testDb, userId, '2026-10-07', 120);
     let [a] = await testDb.select().from(actividadDiaria);
     expect(a.segundos).toBe(720);
-    for (let i = 0; i < 30; i++) await sumarActividad(testDb, userId, '2026-10-07', 600, { maxPorVentana: 1000 });
+    for (let i = 0; i < 100; i++) await sumarActividad(testDb, userId, '2026-10-07', 600, { maxPorVentana: 1000 });
     [a] = await testDb.select().from(actividadDiaria);
     expect(a.segundos).toBe(MAX_SEGUNDOS_DIA);
   });

@@ -10,6 +10,8 @@ import { registrarRespuesta, registrarRespuestaConTarjetas } from '@/lib/aprendi
 import { agregarTarjetas } from '@/lib/aprendizaje/tarjetas.repo';
 import { completarItem, itemsCompletados } from '@/lib/aprendizaje/progreso.repo';
 import { normalizarTermino } from '@/lib/aprendizaje/terminos';
+import { actualizarDia } from '@/lib/plan/plan.repo';
+import { diaBogota } from '@/lib/tiempo/bogota';
 
 const idSchema = z.string().max(80);
 
@@ -45,6 +47,8 @@ export async function completarItemAction(input: { itemId: string }) {
   const leccion = getLeccion(item.id);
   // Siempre (idempotente): si un intento previo falló tras el insert, se autocorrige.
   if (leccion) await agregarTarjetas(db, u.userId, item.nivel, leccion.terminos, new Date());
+  // Si forma parte del plan de hoy, se tacha sola (sin día empezado no hace nada).
+  await actualizarDia(db, u.userId, diaBogota(new Date()), (d) => ({ tachar: !leccion ? ['escuchar'] : d.leccionId === leccion.id ? ['leccion'] : [] }));
   return { ok: true as const, nuevo: r === 'nuevo' };
 }
 

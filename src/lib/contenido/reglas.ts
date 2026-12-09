@@ -1,4 +1,4 @@
-import { archivoSchema, BLOQUES, type Catalogo, type Ejercicio, type EntradaGlosario, type Evaluacion, type Leccion, type PreguntaEntrevista, type Shadowing, type Tramo } from './esquema';
+import { archivoSchema, BLOQUES, type Catalogo, type Ejercicio, type EntradaGlosario, type Evaluacion, type Leccion, type PreguntaEntrevista, type Shadowing, type Situacion, type Tramo } from './esquema';
 import { terminosDeLectura } from './lectura';
 
 export type ArchivoCargado = { ruta: string; datos: unknown; demo: boolean; /** Mensaje si el archivo no se pudo leer o parsear (YAML mal formado). */ errorLectura?: string };
@@ -98,6 +98,7 @@ export function validarCatalogo(archivos: ArchivoCargado[], opts: { estricto: bo
   const evaluaciones: { ev: Evaluacion; demo: boolean }[] = [];
   const demoIds = new Set<string>();
   const entrevistas: PreguntaEntrevista[] = []; const shadowing: Shadowing[] = [];
+  const situaciones: { s: Situacion; nivel: string }[] = [];
 
   for (const a of archivos) {
     if (a.errorLectura !== undefined) { errores.push(`${a.ruta}: YAML mal formado: ${a.errorLectura}`); continue; }
@@ -112,6 +113,13 @@ export function validarCatalogo(archivos: ArchivoCargado[], opts: { estricto: bo
       if (!d.revisado && !a.demo) (opts.estricto ? errores : avisos).push(`${a.ruta}: revisado: false`);
       if (d.tipo === 'entrevistas') entrevistas.push(...d.preguntas.map((p) => ({ ...p, rol: d.rol })));
       else shadowing.push(d);
+      continue;
+    }
+    if (d.tipo === 'situaciones') {
+      const esperado = `content/situaciones/situaciones-${d.nivel.toLowerCase()}.yaml`;
+      if (!a.demo && a.ruta !== esperado) errores.push(`${a.ruta}: debe estar en ${esperado}`);
+      if (!d.revisado && !a.demo) (opts.estricto ? errores : avisos).push(`${a.ruta}: revisado: false`);
+      situaciones.push(...d.situaciones.map((s) => ({ s, nivel: d.nivel })));
       continue;
     }
     if (!a.demo) errores.push(...reglasArchivo(a.ruta, d));
@@ -184,6 +192,12 @@ export function validarCatalogo(archivos: ArchivoCargado[], opts: { estricto: bo
     if (idsPregunta.has(p.id)) errores.push(`id duplicado: ${p.id}`);
     idsPregunta.add(p.id);
   }
-  const catalogo: Catalogo = { lecciones, tramos, glosario, evaluaciones: [...porNivel.values()].map((x) => x.ev), entrevistas, shadowing };
+  const conSituacion = new Set<string>();
+  for (const { s, nivel } of situaciones) {
+    if (conSituacion.has(s.leccion)) errores.push(`situación duplicada: ${s.leccion}`);
+    conSituacion.add(s.leccion);
+    if (lecciones.find((l) => l.id === s.leccion)?.nivel !== nivel) errores.push(`situación ${s.leccion}: no hay una lección ${nivel} con ese id`);
+  }
+  const catalogo: Catalogo = { lecciones, tramos, glosario, evaluaciones: [...porNivel.values()].map((x) => x.ev), entrevistas, shadowing, situaciones: situaciones.map((x) => x.s) };
   return { errores, avisos, catalogo };
 }

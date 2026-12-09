@@ -2,8 +2,9 @@
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef } from 'react';
 
-const RUTAS = [/^\/leccion\//, /^\/repaso$/, /^\/escuchar\/.+/];
-const INACTIVO_MS = 60_000;
+const RUTAS = [/^\/leccion\//, /^\/repaso$/, /^\/escuchar\/.+/, /^\/plan\/(?!temas$)/, /^\/entrevistas\/.+/];
+/** 3 min: leer, escuchar o pensar una frase sin tocar la pantalla sigue siendo estudiar. */
+const INACTIVO_MS = 180_000;
 const ENVIO_MS = 120_000;
 
 export function MedidorActividad() {

@@ -6,9 +6,9 @@ import { z } from 'zod';
 import { getDb } from '@/lib/db/client';
 import { requireUser } from '@/lib/auth/current-user';
 import { setMetaDiaria } from '@/lib/progreso/repo';
+import { metaSchema } from '@/lib/progreso/metas';
 import { COOKIE_TEMA, TEMAS_UI } from '@/lib/tema';
 
-const metaSchema = z.coerce.number().pipe(z.union([z.literal(5), z.literal(10), z.literal(15)]));
 
 export async function cambiarMetaAction(form: FormData) {
   const u = await requireUser();

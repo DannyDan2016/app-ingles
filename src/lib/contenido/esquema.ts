@@ -82,7 +82,17 @@ export const shadowingSchema = z.object({
   frases: z.array(z.object({ texto, traduccion: texto, start: z.number().int().min(0), end: z.number().int().min(1) })).length(6),
 });
 
-export const archivoSchema = z.discriminatedUnion('tipo', [leccionSchema, tramoSchema, glosarioSchema, evaluacionSchema, bancoEntrevistasSchema, shadowingSchema]);
+export const CONTEXTOS = ['daily', 'equipo', 'negocio', 'entrevista'] as const;
+/** Una situación real de trabajo por lección: escena para visualizar, frases con su gramática y papel para Claude. */
+export const situacionSchema = z.object({
+  leccion: id, contexto: z.enum(CONTEXTOS), titulo: texto, escena: texto,
+  imagina: z.array(texto).length(3),
+  frases: z.array(z.object({ en: texto, es: texto })).min(3).max(6),
+  claude: texto, mision: texto,
+});
+export const situacionesSchema = z.object({ tipo: z.literal('situaciones'), nivel, revisado: z.boolean(), situaciones: z.array(situacionSchema).min(1) });
+
+export const archivoSchema = z.discriminatedUnion('tipo', [leccionSchema, tramoSchema, glosarioSchema, evaluacionSchema, bancoEntrevistasSchema, shadowingSchema, situacionesSchema]);
 
 export type Nivel = z.infer<typeof nivel>;
 export type Tema = z.infer<typeof tema>;
@@ -99,4 +109,6 @@ export type RolEntrevista = (typeof ROLES_ENTREVISTA)[number];
 export type NivelEntrevista = (typeof NIVELES_ENTREVISTA)[number];
 export type PreguntaEntrevista = z.infer<typeof preguntaEntrevistaSchema> & { rol: RolEntrevista };
 export type Shadowing = z.infer<typeof shadowingSchema>;
-export type Catalogo = { lecciones: Leccion[]; tramos: Tramo[]; glosario: EntradaGlosario[]; evaluaciones: Evaluacion[]; entrevistas: PreguntaEntrevista[]; shadowing: Shadowing[] };
+export type Catalogo = { lecciones: Leccion[]; tramos: Tramo[]; glosario: EntradaGlosario[]; evaluaciones: Evaluacion[]; entrevistas: PreguntaEntrevista[]; shadowing: Shadowing[]; situaciones: Situacion[] };
+export type Contexto = (typeof CONTEXTOS)[number];
+export type Situacion = z.infer<typeof situacionSchema>;

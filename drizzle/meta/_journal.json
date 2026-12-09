@@ -36,6 +36,13 @@
       "when": 1792026782407,
       "tag": "0004_perfect_ultron",
       "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1796848643295,
+      "tag": "0005_plan_estudio",
+      "breakpoints": true
     }
   ]
 }
