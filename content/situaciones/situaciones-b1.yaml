@@ -1,6 +1,6 @@
 tipo: situaciones
 nivel: B1
-revisado: false
+revisado: true
 situaciones:
   - leccion: b1-ia-01
     contexto: daily

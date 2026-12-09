@@ -1,6 +1,6 @@
 tipo: situaciones
 nivel: A2
-revisado: false
+revisado: true
 situaciones:
   - leccion: a2-ia-01
     contexto: daily
