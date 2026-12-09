@@ -7,6 +7,7 @@ export function buildCsp(nonce: string, { dev, https }: { dev: boolean; https: b
     "font-src 'self'",
     "connect-src 'self'",
     "object-src 'none'",
+    "worker-src 'none'",
     "base-uri 'self'",
     "form-action 'self'",
     "frame-ancestors 'none'",

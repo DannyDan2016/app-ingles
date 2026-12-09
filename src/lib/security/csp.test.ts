@@ -7,9 +7,10 @@ describe('buildCsp', () => {
     expect(prod).toContain("script-src 'self' 'nonce-abc' 'strict-dynamic'");
     expect(prod).not.toContain('unsafe-eval');
   });
-  it('bloquea framing y objetos', () => {
+  it('bloquea framing, objetos y workers', () => {
     expect(prod).toContain("frame-ancestors 'none'");
     expect(prod).toContain("object-src 'none'");
+    expect(prod).toContain("worker-src 'none'");
   });
   it('permite solo el iframe de youtube-nocookie y las miniaturas de i.ytimg.com', () => {
     expect(prod).toContain('frame-src https://www.youtube-nocookie.com');
