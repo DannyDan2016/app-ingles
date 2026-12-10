@@ -2,6 +2,9 @@ export const NIVELES = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'] as const;
 export type Nivel = (typeof NIVELES)[number];
 export type EstadoNivel = 'aprobado' | 'en_curso' | 'omitido' | 'bloqueado';
 export const NIVEL_POR_DEFECTO: Nivel = 'A2';
+/** Niveles por los que se puede empezar; se cambian en Perfil sin perder el avance. */
+export const NIVELES_DE_INICIO = ['A1', 'A2'] as const;
+export type NivelDeInicio = (typeof NIVELES_DE_INICIO)[number];
 
 export function isNivel(x: unknown): x is Nivel {
   return typeof x === 'string' && (NIVELES as readonly string[]).includes(x);

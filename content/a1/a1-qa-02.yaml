@@ -1,0 +1,101 @@
+tipo: leccion
+id: a1-qa-02
+nivel: A1
+tema: qa
+orden: 2
+titulo: My Working Day
+objetivo: Contar qué haces cada día en tu trabajo.
+gramatica: 'Present simple: I work / she works. Negativo: I don''t work / she doesn''t work'
+lectura: |
+  I [[start]] work at eight. First, I drink coffee and I read my messages. Then I [[test]] the app.
+
+  I [[write]] a [[report]] every day. My friend Rita works with me. She tests the [[login]] page. She writes short reports, and she always [[checks|check]] them two times.
+
+  We don't work on Saturdays. Rita doesn't like meetings, but she likes our team.
+
+  I finish at five. I go home and I study English.
+terminos:
+- start
+- test
+- write
+- report
+- login
+- check
+ejercicios:
+- id: a1-qa-02-e1
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: She ___ the app every day. (test)
+  respuesta: tests
+  explicacion: 'Con he, she o it el verbo lleva una -s: she tests.'
+- id: a1-qa-02-e2
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: I ___ work on Saturdays. (no trabajo)
+  respuesta: don't
+  aceptadas:
+  - do not
+  explicacion: 'Negativo con I, you, we, they: don''t + verbo.'
+- id: a1-qa-02-e3
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: Rita ___ like meetings. (no le gustan)
+  respuesta: doesn't
+  aceptadas:
+  - does not
+  explicacion: Con she se usa doesn't. La -s ya va ahí, por eso «like» queda sin -s.
+- id: a1-qa-02-e4
+  tipo: opcion_multiple
+  enunciado: Which sentence is correct?
+  opciones:
+  - He work with me.
+  - He works with me.
+  - He working with me.
+  correcta: 1
+  explicacion: '«He» lleva -s en el verbo: he works.'
+- id: a1-qa-02-e5
+  tipo: opcion_multiple
+  enunciado: Which negative sentence is correct?
+  opciones:
+  - She doesn't writes reports.
+  - She don't write reports.
+  - She doesn't write reports.
+  correcta: 2
+  explicacion: 'Solo hay una -s: si está en «doesn''t», el verbo va sin ella.'
+- id: a1-qa-02-e6
+  tipo: ordenar
+  enunciado: Ordena para formar la frase.
+  piezas:
+  - I
+  - write
+  - a report
+  - every day
+  explicacion: 'Orden: quién + verbo + qué + cuándo.'
+- id: a1-qa-02-e7
+  tipo: verdadero_falso
+  enunciado: ¿Verdadero o falso según la lectura?
+  afirmacion: Leo and Rita work on Saturdays.
+  correcta: false
+  explicacion: La lectura dice «We don't work on Saturdays».
+- id: a1-qa-02-e8
+  tipo: emparejar
+  enunciado: Empareja cada palabra con su traducción.
+  pares:
+  - a: start
+    b: empezar
+  - a: test
+    b: probar
+  - a: write
+    b: escribir
+  - a: report
+    b: informe
+  - a: login
+    b: inicio de sesión
+  explicacion: Son las palabras clave de la lectura. Dilas en voz alta al unirlas.
+  terminos:
+  - start
+  - test
+  - write
+  - report
+  - login
+revisado: false

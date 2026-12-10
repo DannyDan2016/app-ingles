@@ -1,0 +1,97 @@
+tipo: leccion
+id: a1-backend-02
+nivel: A1
+tema: backend
+orden: 8
+titulo: The Backup Is at Night
+objetivo: Hablar de tu horario y de tus reuniones.
+gramatica: 'Preposiciones de tiempo: at (hora, night), on (días y fechas), in (meses, años, partes del día)'
+lectura: |
+  Our team has a clear [[schedule]]. The daily [[meeting]] is at nine. It is short: only ten minutes.
+
+  On Mondays, we plan the week. On Fridays, we show our work. In the morning, the server is busy. In the afternoon, it is quiet.
+
+  The [[backup]] starts at night, at two. I sleep at that time!
+
+  The new [[version]] is ready in March. The [[deadline]] is on March 5. My holiday is in April. I [[need]] it!
+terminos:
+- schedule
+- meeting
+- backup
+- version
+- deadline
+- need
+ejercicios:
+- id: a1-backend-02-e1
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: The meeting is ___ nine.
+  respuesta: at
+  explicacion: 'Con la hora exacta: at nine.'
+- id: a1-backend-02-e2
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: We plan the week ___ Mondays.
+  respuesta: 'on'
+  explicacion: 'Con los días de la semana: on Mondays.'
+- id: a1-backend-02-e3
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: The new version is ready ___ March.
+  respuesta: in
+  explicacion: 'Con los meses: in March.'
+- id: a1-backend-02-e4
+  tipo: opcion_multiple
+  enunciado: The backup starts ___ night.
+  opciones:
+  - in
+  - 'on'
+  - at
+  correcta: 2
+  explicacion: '«At night» es una expresión fija: de noche.'
+- id: a1-backend-02-e5
+  tipo: opcion_multiple
+  enunciado: Which sentence is correct?
+  opciones:
+  - I work in the morning.
+  - I work at the morning.
+  - I work on the morning.
+  correcta: 0
+  explicacion: 'Las partes del día van con in: in the morning. Solo «night» va con at.'
+- id: a1-backend-02-e6
+  tipo: ordenar
+  enunciado: Ordena para formar la frase.
+  piezas:
+  - The deadline
+  - is
+  - 'on'
+  - March 5
+  explicacion: Con una fecha completa va «on».
+- id: a1-backend-02-e7
+  tipo: verdadero_falso
+  enunciado: ¿Verdadero o falso según la lectura?
+  afirmacion: The daily meeting is ten minutes.
+  correcta: true
+  explicacion: 'La lectura dice «It is short: only ten minutes».'
+- id: a1-backend-02-e8
+  tipo: emparejar
+  enunciado: Empareja cada palabra con su traducción.
+  pares:
+  - a: schedule
+    b: horario
+  - a: meeting
+    b: reunión
+  - a: backup
+    b: copia de seguridad
+  - a: version
+    b: versión
+  - a: deadline
+    b: fecha límite
+  explicacion: Son las palabras clave de la lectura. Dilas en voz alta al unirlas.
+  terminos:
+  - schedule
+  - meeting
+  - backup
+  - version
+  - deadline
+revisado: false

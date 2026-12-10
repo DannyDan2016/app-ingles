@@ -1,0 +1,99 @@
+tipo: leccion
+id: a1-backend-01
+nivel: A1
+tema: backend
+orden: 4
+titulo: Questions for a New Colleague
+objetivo: Hacer preguntas sencillas a un compañero nuevo.
+gramatica: 'Preguntas: Are you…? / Do you…? / Does she…? y palabras what, where, when, who, why, how'
+lectura: |
+  Marta is new in the company. Sam has five [[questions|question]] for her.
+
+  "Are you a developer?" "Yes, I am."
+  "Where do you work?" "I work at home."
+  "What do you do?" "I work with the [[server]]. I write [[code]] for the [[database]]."
+  "Do you like your job?" "Yes, I do. It is fun!"
+  "When do you start?" "I start at nine."
+
+  Now Marta has a question for Sam. "Does our team have a [[chat]]?" "Yes, it does. This is the [[link]]. Welcome!"
+terminos:
+- question
+- server
+- code
+- database
+- chat
+- link
+ejercicios:
+- id: a1-backend-01-e1
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: Where ___ you work?
+  respuesta: do
+  explicacion: 'Con verbos normales la pregunta necesita «do»: where do you work?'
+- id: a1-backend-01-e2
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: ___ you a developer?
+  respuesta: Are
+  explicacion: 'Con to be no hace falta «do»: el verbo salta al principio. Are you…?'
+- id: a1-backend-01-e3
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: ___ she like her job?
+  respuesta: Does
+  explicacion: Con he, she, it usamos «does», y el verbo va sin -s.
+- id: a1-backend-01-e4
+  tipo: opcion_multiple
+  enunciado: Which question is correct?
+  opciones:
+  - What you do?
+  - What do you do?
+  - What does you do?
+  correcta: 1
+  explicacion: 'Palabra de pregunta + do + persona + verbo: what do you do?'
+- id: a1-backend-01-e5
+  tipo: opcion_multiple
+  enunciado: 'Answer: «Do you work at home?»'
+  opciones:
+  - Yes, I do.
+  - Yes, I am.
+  - Yes, I work do.
+  correcta: 0
+  explicacion: 'Si preguntan con «do», respondes con «do»: Yes, I do.'
+- id: a1-backend-01-e6
+  tipo: ordenar
+  enunciado: Ordena para formar la frase.
+  piezas:
+  - When
+  - do
+  - you
+  - start?
+  explicacion: 'Orden: palabra de pregunta + do + persona + verbo.'
+- id: a1-backend-01-e7
+  tipo: verdadero_falso
+  enunciado: ¿Verdadero o falso según la lectura?
+  afirmacion: Marta works at home.
+  correcta: true
+  explicacion: Marta responde «I work at home».
+- id: a1-backend-01-e8
+  tipo: emparejar
+  enunciado: Empareja cada palabra con su traducción.
+  pares:
+  - a: question
+    b: pregunta
+  - a: server
+    b: servidor
+  - a: code
+    b: código
+  - a: database
+    b: base de datos
+  - a: chat
+    b: chat
+  explicacion: Son las palabras clave de la lectura. Dilas en voz alta al unirlas.
+  terminos:
+  - question
+  - server
+  - code
+  - database
+  - chat
+revisado: false

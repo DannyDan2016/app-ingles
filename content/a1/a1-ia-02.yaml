@@ -1,0 +1,97 @@
+tipo: leccion
+id: a1-ia-02
+nivel: A1
+tema: ia
+orden: 10
+titulo: How Much Time Do We Have?
+objetivo: Decir cuántas pruebas y cuánto tiempo tienes.
+gramatica: 'Contables e incontables: some (afirmativo), any (negativo y pregunta), many (contables), much (incontables)'
+lectura: |
+  Our team has a new AI [[tool]]. It makes some [[tests|test]] for us. But how many tests do we need? Ten is a good [[number]].
+
+  How much time do we have? We don't have much time today. We have some [[examples|example]], but we don't have any [[results|result]].
+
+  Is there any coffee? Yes, there is some coffee in the kitchen. Good!
+
+  The AI gives a lot of [[information]]. We don't need much information. We need good tests.
+terminos:
+- tool
+- test
+- number
+- example
+- result
+- information
+ejercicios:
+- id: a1-ia-02-e1
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: How ___ tests do we need?
+  respuesta: many
+  explicacion: 'Las pruebas se cuentan una a una: how many.'
+- id: a1-ia-02-e2
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: How ___ time do we have?
+  respuesta: much
+  explicacion: '«Time» no se cuenta una a una: how much time.'
+- id: a1-ia-02-e3
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: We don't have ___ results. (ninguno)
+  respuesta: any
+  explicacion: En frases negativas se usa «any».
+- id: a1-ia-02-e4
+  tipo: opcion_multiple
+  enunciado: Which sentence is correct?
+  opciones:
+  - I have some information.
+  - I have an information.
+  - I have some informations.
+  correcta: 0
+  explicacion: '«Information» es incontable: no lleva «an» ni plural.'
+- id: a1-ia-02-e5
+  tipo: opcion_multiple
+  enunciado: Which question is correct?
+  opciones:
+  - Do you have many time?
+  - Do you have any questions?
+  - Do you have much questions?
+  correcta: 1
+  explicacion: En preguntas se usa «any», y «questions» es contable.
+- id: a1-ia-02-e6
+  tipo: ordenar
+  enunciado: Ordena para formar la frase.
+  piezas:
+  - We
+  - don't have
+  - much time
+  - today
+  explicacion: 'Orden: quién + verbo en negativo + qué + cuándo.'
+- id: a1-ia-02-e7
+  tipo: verdadero_falso
+  enunciado: ¿Verdadero o falso según la lectura?
+  afirmacion: The team has a lot of time today.
+  correcta: false
+  explicacion: La lectura dice «We don't have much time today».
+- id: a1-ia-02-e8
+  tipo: emparejar
+  enunciado: Empareja cada palabra con su traducción.
+  pares:
+  - a: tool
+    b: herramienta
+  - a: test
+    b: prueba
+  - a: number
+    b: número
+  - a: example
+    b: ejemplo
+  - a: result
+    b: resultado
+  explicacion: Son las palabras clave de la lectura. Dilas en voz alta al unirlas.
+  terminos:
+  - tool
+  - test
+  - number
+  - example
+  - result
+revisado: false

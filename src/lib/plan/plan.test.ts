@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { cargarArchivos } from '../../../scripts/contenido/cargar';
 import { validarCatalogo } from '@/lib/contenido/reglas';
 import type { RespuestaUsuario } from '@/lib/aprendizaje/corregir';
-import { decidirDia, temasARepasar, temasDeLaSemana, type Dia } from './dia';
+import { decidirDia, sinPendientesDeOtroNivel, temasARepasar, temasDeLaSemana, type Dia } from './dia';
 import { resumenTareas, tareasDelDia } from './tareas';
 import { comparar, similitud } from './frases';
 import { corregirCierre, frasesDictado, notaDictado, preguntasCierre, vistaCierre, type Tema } from './cierre';
@@ -24,7 +24,7 @@ describe('contenido de situaciones', () => {
   it('es válido y cada lección tiene la suya, con los 4 contextos en cada nivel', () => {
     expect(errores).toEqual([]);
     expect(catalogo.situaciones.map((s) => s.leccion).sort()).toEqual(catalogo.lecciones.map((l) => l.id).sort());
-    for (const nivel of ['a2', 'b1', 'b2']) expect(new Set(catalogo.situaciones.filter((s) => s.leccion.startsWith(nivel)).map((s) => s.contexto)).size).toBe(4);
+    for (const nivel of ['a1', 'a2', 'b1', 'b2']) expect(new Set(catalogo.situaciones.filter((s) => s.leccion.startsWith(nivel)).map((s) => s.contexto)).size).toBe(4);
   });
 });
 
@@ -36,6 +36,11 @@ describe('decidirDia', () => {
   it('tras 6 temas aprobados: semanal, y al cerrarla se vuelve a los temas', () => {
     expect(decidirDia(aprobados(6), 'l7', [])).toMatchObject({ motivo: 'semanal', tipo: 'semanal', leccionId: null });
     expect(decidirDia([dia(7, null), ...aprobados(6)], 'l7', [])).toMatchObject({ motivo: 'nuevo', leccionId: 'l7' });
+  });
+  it('al cambiar a A1, el tema A2 a medias no se arrastra', () => {
+    const previos = [dia(2, 'l2', { notaTest: null, cerradoAt: null }), dia(1, 'l1')];
+    expect(decidirDia(sinPendientesDeOtroNivel(previos, 'A1'), 'a1-qa-01', [])).toMatchObject({ motivo: 'nuevo', leccionId: 'a1-qa-01' });
+    expect(sinPendientesDeOtroNivel(previos, 'A2')).toEqual(previos);
   });
   it('sin lecciones nuevas: repasa la estudiada hace más tiempo', () => expect(decidirDia(aprobados(3), null, ['l1', 'l2', 'l3'])).toMatchObject({ motivo: 'repaso', leccionId: 'l1' }));
 });
@@ -95,6 +100,11 @@ describe('cierre', () => {
 });
 
 describe('mensaje para Claude', () => {
+  it('en A1 pide frases cortas y explicación en español', () => {
+    const m = mensajeClaude({ nivel: 'A1', temas: [tema('a1-qa-01')], repaso: [], explicacion: '', escritura: '', erroresAnteriores: '' });
+    for (const x of ['my level is A1', '8 words maximum', 'explain it in Spanish']) expect(m).toContain(x);
+  });
+
   it('lleva la situación, la gramática, el repaso y los textos del día', () => {
     const t = tema('a2-qa-01');
     const m = mensajeClaude({ nivel: 'A2', temas: [t], repaso: [tema('a2-ia-01')], explicacion: 'A bug is like a hole in a shoe.', escritura: '', erroresAnteriores: 'I goed → I went' });

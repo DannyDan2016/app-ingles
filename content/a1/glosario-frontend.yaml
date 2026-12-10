@@ -1,0 +1,130 @@
+tipo: glosario
+nivel: A1
+tema: frontend
+entradas:
+- termino: laptop
+  categoria: noun
+  traduccion_es: computador portátil
+  definicion_en: A small computer that you can carry.
+  ejemplo_en: My laptop is fast.
+  nivel: A1
+  tema: frontend
+- termino: screen
+  categoria: noun
+  traduccion_es: pantalla
+  definicion_en: The part of a computer where you see things.
+  ejemplo_en: I have two screens.
+  nivel: A1
+  tema: frontend
+- termino: website
+  categoria: noun
+  traduccion_es: sitio web
+  definicion_en: A group of pages on the internet.
+  ejemplo_en: The website is blue.
+  nivel: A1
+  tema: frontend
+- termino: keyboard
+  categoria: noun
+  traduccion_es: teclado
+  definicion_en: The part with letters that you use to write.
+  ejemplo_en: Her keyboard is new.
+  nivel: A1
+  tema: frontend
+- termino: mouse
+  categoria: noun
+  traduccion_es: ratón
+  definicion_en: The small thing you move and click with your hand.
+  ejemplo_en: The mouse is on the desk.
+  nivel: A1
+  tema: frontend
+- termino: page
+  categoria: noun
+  traduccion_es: página
+  definicion_en: One part of a website.
+  ejemplo_en: The page is short.
+  nivel: A1
+  tema: frontend
+- termino: button
+  categoria: noun
+  traduccion_es: botón
+  definicion_en: A part of the screen that you click.
+  ejemplo_en: The button is green.
+  nivel: A1
+  tema: frontend
+- termino: icon
+  categoria: noun
+  traduccion_es: icono
+  definicion_en: A small picture that means something.
+  ejemplo_en: The icon is a house.
+  nivel: A1
+  tema: frontend
+- termino: image
+  categoria: noun
+  traduccion_es: imagen
+  definicion_en: A picture on a page.
+  ejemplo_en: The image is very big.
+  nivel: A1
+  tema: frontend
+- termino: menu
+  categoria: noun
+  traduccion_es: menú
+  definicion_en: A list of things you can choose.
+  ejemplo_en: Open the menu.
+  nivel: A1
+  tema: frontend
+- termino: option
+  categoria: noun
+  traduccion_es: opción
+  definicion_en: One thing you can choose.
+  ejemplo_en: I like this option.
+  nivel: A1
+  tema: frontend
+- termino: design
+  categoria: noun
+  traduccion_es: diseño
+  definicion_en: How a page looks.
+  ejemplo_en: The design is clean.
+  nivel: A1
+  tema: frontend
+- termino: home page
+  categoria: noun
+  traduccion_es: página de inicio
+  definicion_en: The first page of a website.
+  ejemplo_en: The home page is new.
+  nivel: A1
+  tema: frontend
+- termino: logo
+  categoria: noun
+  traduccion_es: logotipo
+  definicion_en: The picture of a company.
+  ejemplo_en: The logo is at the top.
+  nivel: A1
+  tema: frontend
+- termino: search box
+  categoria: noun
+  traduccion_es: cuadro de búsqueda
+  definicion_en: The box where you write to find things.
+  ejemplo_en: Write in the search box.
+  nivel: A1
+  tema: frontend
+- termino: title
+  categoria: noun
+  traduccion_es: título
+  definicion_en: The name of a page or a text.
+  ejemplo_en: The title is short.
+  nivel: A1
+  tema: frontend
+- termino: form
+  categoria: noun
+  traduccion_es: formulario
+  definicion_en: A page with boxes for your information.
+  ejemplo_en: The form has three boxes.
+  nivel: A1
+  tema: frontend
+- termino: footer
+  categoria: noun
+  traduccion_es: pie de página
+  definicion_en: The last part of a page.
+  ejemplo_en: The link is in the footer.
+  nivel: A1
+  tema: frontend

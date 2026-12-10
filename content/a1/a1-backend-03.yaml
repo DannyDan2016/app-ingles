@@ -1,0 +1,99 @@
+tipo: leccion
+id: a1-backend-03
+nivel: A1
+tema: backend
+orden: 11
+titulo: The City, the Company and Software
+objetivo: Hablar de tu ciudad, tu empresa y tu equipo.
+gramatica: The con algo concreto; sin artículo con ideas generales, ciudades, idiomas y go to work
+lectura: |
+  I live in Bogota. The [[city]] is big and the mornings are cold. I speak Spanish, and I study English.
+
+  I like software. The software in my [[company]] is for banks. The company is not big, but the people are great.
+
+  I go to [[work]] by bus. On the bus, I read about [[technology]]. At work, I look at the [[system]] and I talk to the team.
+
+  [[Security|security]] is important for banks. The security of our system is my first job every day.
+terminos:
+- city
+- company
+- work
+- technology
+- system
+- security
+ejercicios:
+- id: a1-backend-03-e1
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: I like software. ___ software in my company is for banks.
+  respuesta: The
+  explicacion: 'La segunda frase habla de un software concreto, el de mi empresa: the software.'
+- id: a1-backend-03-e2
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: I live in Bogota. ___ city is big.
+  respuesta: The
+  explicacion: 'Ya sabemos qué ciudad es: the city.'
+- id: a1-backend-03-e3
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: Look at ___ system, please. (el nuestro)
+  respuesta: the
+  aceptadas:
+  - our
+  explicacion: 'Es un sistema concreto que los dos conocemos: the system.'
+- id: a1-backend-03-e4
+  tipo: opcion_multiple
+  enunciado: Which sentence is correct?
+  opciones:
+  - I study the English.
+  - I study English.
+  - I study an English.
+  correcta: 1
+  explicacion: 'Los idiomas van sin artículo: I study English.'
+- id: a1-backend-03-e5
+  tipo: opcion_multiple
+  enunciado: How do you say «Voy al trabajo»?
+  opciones:
+  - I go to the work.
+  - I go work.
+  - I go to work.
+  correcta: 2
+  explicacion: «Go to work» es una expresión fija, sin «the».
+- id: a1-backend-03-e6
+  tipo: ordenar
+  enunciado: Ordena para formar la frase.
+  piezas:
+  - Security
+  - is
+  - important
+  - for banks
+  explicacion: Security, en general, va sin artículo.
+- id: a1-backend-03-e7
+  tipo: verdadero_falso
+  enunciado: ¿Verdadero o falso según la lectura?
+  afirmacion: The writer lives in a small city.
+  correcta: false
+  explicacion: La lectura dice «The city is big».
+- id: a1-backend-03-e8
+  tipo: emparejar
+  enunciado: Empareja cada palabra con su traducción.
+  pares:
+  - a: city
+    b: ciudad
+  - a: company
+    b: empresa
+  - a: work
+    b: trabajo
+  - a: technology
+    b: tecnología
+  - a: system
+    b: sistema
+  explicacion: Son las palabras clave de la lectura. Dilas en voz alta al unirlas.
+  terminos:
+  - city
+  - company
+  - work
+  - technology
+  - system
+revisado: false

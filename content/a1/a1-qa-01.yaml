@@ -1,0 +1,97 @@
+tipo: leccion
+id: a1-qa-01
+nivel: A1
+tema: qa
+orden: 1
+titulo: My New Team
+objetivo: Presentarte y presentar a tu equipo.
+gramatica: 'Verbo to be en presente: I am / you are / he, she, it is / we, they are. Negativo: I am not, it is not'
+lectura: |
+  Hi! I am Leo. I am a [[tester]]. This is my first day, and I am happy.
+
+  My [[team]] is small. We are four people. Ana is a [[developer]]. She is from Spain. Tom is the team [[lead]]. He is very kind. Rita is a tester too.
+
+  Our [[app]] is for hotels. It is new, so it is not perfect. The [[office]] is in the city, but Ana is at home today.
+
+  I am not nervous. My team is great!
+terminos:
+- tester
+- team
+- developer
+- lead
+- app
+- office
+ejercicios:
+- id: a1-qa-01-e1
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: I ___ a tester.
+  respuesta: am
+  explicacion: 'Con «I» siempre va «am». Es una pareja fija: I am.'
+- id: a1-qa-01-e2
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: They ___ developers.
+  respuesta: are
+  explicacion: 'Con «they» (ellos, ellas) va «are»: hablamos de varias personas.'
+- id: a1-qa-01-e3
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: The app ___ new.
+  respuesta: is
+  explicacion: «The app» es una sola cosa (it), así que va «is».
+- id: a1-qa-01-e4
+  tipo: opcion_multiple
+  enunciado: Which sentence is correct?
+  opciones:
+  - She are from Spain.
+  - She is from Spain.
+  - She am from Spain.
+  correcta: 1
+  explicacion: '«She» es una sola persona: she is.'
+- id: a1-qa-01-e5
+  tipo: opcion_multiple
+  enunciado: How do you say «No estoy nervioso»?
+  opciones:
+  - I not am nervous.
+  - I no am nervous.
+  - I am not nervous.
+  correcta: 2
+  explicacion: '«Not» va después del verbo to be: I am not.'
+- id: a1-qa-01-e6
+  tipo: ordenar
+  enunciado: Ordena para formar la frase.
+  piezas:
+  - My team
+  - is
+  - small
+  - but great
+  explicacion: 'Orden: quién (my team) + to be (is) + cómo es (small).'
+- id: a1-qa-01-e7
+  tipo: verdadero_falso
+  enunciado: ¿Verdadero o falso según la lectura?
+  afirmacion: The app is perfect.
+  correcta: false
+  explicacion: 'La lectura dice «it is not perfect»: no es perfecta, porque es nueva.'
+- id: a1-qa-01-e8
+  tipo: emparejar
+  enunciado: Empareja cada palabra con su traducción.
+  pares:
+  - a: tester
+    b: tester (quien prueba software)
+  - a: team
+    b: equipo
+  - a: developer
+    b: desarrollador o desarrolladora
+  - a: lead
+    b: líder (del equipo)
+  - a: app
+    b: aplicación
+  explicacion: Son las palabras clave de la lectura. Dilas en voz alta al unirlas.
+  terminos:
+  - tester
+  - team
+  - developer
+  - lead
+  - app
+revisado: false

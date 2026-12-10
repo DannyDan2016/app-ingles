@@ -1,0 +1,130 @@
+tipo: glosario
+nivel: A1
+tema: backend
+entradas:
+- termino: question
+  categoria: noun
+  traduccion_es: pregunta
+  definicion_en: Words you say when you want information.
+  ejemplo_en: I have a question.
+  nivel: A1
+  tema: backend
+- termino: server
+  categoria: noun
+  traduccion_es: servidor
+  definicion_en: A computer that gives data to other computers.
+  ejemplo_en: The server is slow today.
+  nivel: A1
+  tema: backend
+- termino: code
+  categoria: noun
+  traduccion_es: código
+  definicion_en: The text that developers write to make programs.
+  ejemplo_en: She writes code.
+  nivel: A1
+  tema: backend
+- termino: database
+  categoria: noun
+  traduccion_es: base de datos
+  definicion_en: A place where an app keeps its data.
+  ejemplo_en: The database is big.
+  nivel: A1
+  tema: backend
+- termino: chat
+  categoria: noun
+  traduccion_es: chat
+  definicion_en: A place to write short messages to people.
+  ejemplo_en: The team has a chat.
+  nivel: A1
+  tema: backend
+- termino: link
+  categoria: noun
+  traduccion_es: enlace
+  definicion_en: Text that you click to open a page.
+  ejemplo_en: Click the link.
+  nivel: A1
+  tema: backend
+- termino: schedule
+  categoria: noun
+  traduccion_es: horario
+  definicion_en: A list of times and things to do.
+  ejemplo_en: My schedule is full.
+  nivel: A1
+  tema: backend
+- termino: meeting
+  categoria: noun
+  traduccion_es: reunión
+  definicion_en: A time when people talk about work.
+  ejemplo_en: The meeting is at nine.
+  nivel: A1
+  tema: backend
+- termino: backup
+  categoria: noun
+  traduccion_es: copia de seguridad
+  definicion_en: A second copy of your data.
+  ejemplo_en: The backup is at night.
+  nivel: A1
+  tema: backend
+- termino: version
+  categoria: noun
+  traduccion_es: versión
+  definicion_en: One form of an app; a new one comes later.
+  ejemplo_en: The new version is ready.
+  nivel: A1
+  tema: backend
+- termino: deadline
+  categoria: noun
+  traduccion_es: fecha límite
+  definicion_en: The last day to finish something.
+  ejemplo_en: The deadline is on Friday.
+  nivel: A1
+  tema: backend
+- termino: need
+  categoria: verb
+  traduccion_es: necesitar
+  definicion_en: You must have something.
+  ejemplo_en: I need more time.
+  nivel: A1
+  tema: backend
+- termino: city
+  categoria: noun
+  traduccion_es: ciudad
+  definicion_en: A very big town.
+  ejemplo_en: The city is big.
+  nivel: A1
+  tema: backend
+- termino: company
+  categoria: noun
+  traduccion_es: empresa
+  definicion_en: A group of people that sells things or services.
+  ejemplo_en: My company is small.
+  nivel: A1
+  tema: backend
+- termino: work
+  categoria: noun
+  traduccion_es: trabajo
+  definicion_en: What you do to earn money.
+  ejemplo_en: I go to work by bus.
+  nivel: A1
+  tema: backend
+- termino: technology
+  categoria: noun
+  traduccion_es: tecnología
+  definicion_en: Computers, phones and other modern tools.
+  ejemplo_en: I like technology.
+  nivel: A1
+  tema: backend
+- termino: system
+  categoria: noun
+  traduccion_es: sistema
+  definicion_en: Many parts that work together.
+  ejemplo_en: The system is safe.
+  nivel: A1
+  tema: backend
+- termino: security
+  categoria: noun
+  traduccion_es: seguridad
+  definicion_en: Keeping people or data safe.
+  ejemplo_en: Security is important.
+  nivel: A1
+  tema: backend

@@ -10,6 +10,7 @@ import { historial } from '@/lib/evaluacion/evaluacion.repo';
 import { caducado } from '@/lib/evaluacion/elegibilidad';
 import { formatoFechaHora } from '@/lib/tiempo/bogota';
 import { COOKIE_TEMA, temaDesdeCookie, type TemaUI } from '@/lib/tema';
+import { NIVELES_DE_INICIO } from '@/lib/progreso/niveles';
 import { METAS, etiquetaMeta } from '@/lib/progreso/metas';
 import { Boton } from '@/components/boton';
 import { Tarjeta } from '@/components/tarjeta';
@@ -18,7 +19,7 @@ import { salirAction } from '../salir/actions';
 import { EnlaceAdmin } from './enlace-admin';
 import { Recordatorio } from './recordatorio';
 import { InstalarApp } from './instalar-app';
-import { cambiarMetaAction, cambiarTemaAction } from './actions';
+import { cambiarMetaAction, cambiarNivelAction, cambiarTemaAction } from './actions';
 
 const CAJAS = [
   { caja: 1, texto: 'mañana' },
@@ -91,6 +92,22 @@ export default async function PerfilPage() {
             ))}
           </fieldset>
           <Boton type="submit" className="self-start">Guardar meta</Boton>
+        </form>
+      </Tarjeta>
+
+      <Tarjeta aria-labelledby="p-nivel">
+        <h2 id="p-nivel" className="mb-2 text-lg font-semibold">Nivel de inicio</h2>
+        <form action={cambiarNivelAction} className="flex flex-col gap-2">
+          <fieldset className="flex flex-col gap-1">
+            <legend className="mb-1 text-texto-suave">Tu avance se conserva. Si ya empezaste el día de hoy, el cambio se nota en el siguiente.</legend>
+            {NIVELES_DE_INICIO.map((n) => (
+              <label key={n} className="flex min-h-11 items-center gap-3">
+                <input type="radio" name="nivel" value={n} defaultChecked={n === u.nivelInicial} className="size-5" />
+                {n === 'A1' ? 'A1: empezar por la base' : 'A2: ya tengo la base'}
+              </label>
+            ))}
+          </fieldset>
+          <Boton type="submit" className="self-start">Guardar nivel</Boton>
         </form>
       </Tarjeta>
 

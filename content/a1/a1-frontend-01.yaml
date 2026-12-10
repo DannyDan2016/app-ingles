@@ -1,0 +1,99 @@
+tipo: leccion
+id: a1-frontend-01
+nivel: A1
+tema: frontend
+orden: 3
+titulo: Two Screens and a Laptop
+objetivo: Decir qué herramientas tienes y cuáles te faltan.
+gramatica: 'Have / have got: I have (got) / she has (got). Negativo: I don''t have, I haven''t got'
+lectura: |
+  I am a web developer and I work at home. I have a small desk and a fast [[laptop]]. I have got two [[screens|screen]]. One screen is for my code, and one is for the [[website]].
+
+  My friend Eva has a big office. She has got a new [[keyboard]], but she hasn't got a good [[mouse]].
+
+  I don't have a printer. I don't need one!
+
+  We have a meeting every Monday. Eva always has good ideas for our [[page]].
+terminos:
+- laptop
+- screen
+- website
+- keyboard
+- mouse
+- page
+ejercicios:
+- id: a1-frontend-01-e1
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: I ___ two screens. (tengo)
+  respuesta: have
+  explicacion: Con I, you, we, they se usa «have».
+- id: a1-frontend-01-e2
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: She ___ a new keyboard. (tiene)
+  respuesta: has
+  explicacion: Con he, she, it «have» cambia a «has».
+- id: a1-frontend-01-e3
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: I ___ have a printer. (no tengo)
+  respuesta: don't
+  aceptadas:
+  - do not
+  explicacion: El negativo de «have» es don't have.
+- id: a1-frontend-01-e4
+  tipo: opcion_multiple
+  enunciado: Which sentence is correct?
+  opciones:
+  - Eva have got a laptop.
+  - Eva has got a laptop.
+  - Eva is got a laptop.
+  correcta: 1
+  explicacion: Eva = she, por eso «has got».
+- id: a1-frontend-01-e5
+  tipo: opcion_multiple
+  enunciado: How do you say «Tenemos una reunión»?
+  opciones:
+  - We have a meeting.
+  - We are a meeting.
+  - We has a meeting.
+  correcta: 0
+  explicacion: '«Tener» es have. Con we: we have.'
+- id: a1-frontend-01-e6
+  tipo: ordenar
+  enunciado: Ordena para formar la frase.
+  piezas:
+  - I
+  - have got
+  - two screens
+  - on my desk
+  explicacion: 'Orden: quién + have got + qué + dónde.'
+- id: a1-frontend-01-e7
+  tipo: verdadero_falso
+  enunciado: ¿Verdadero o falso según la lectura?
+  afirmacion: The writer has a printer.
+  correcta: false
+  explicacion: La lectura dice «I don't have a printer».
+- id: a1-frontend-01-e8
+  tipo: emparejar
+  enunciado: Empareja cada palabra con su traducción.
+  pares:
+  - a: laptop
+    b: computador portátil
+  - a: screen
+    b: pantalla
+  - a: website
+    b: sitio web
+  - a: keyboard
+    b: teclado
+  - a: mouse
+    b: ratón
+  explicacion: Son las palabras clave de la lectura. Dilas en voz alta al unirlas.
+  terminos:
+  - laptop
+  - screen
+  - website
+  - keyboard
+  - mouse
+revisado: false

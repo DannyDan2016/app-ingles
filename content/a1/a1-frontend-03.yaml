@@ -1,0 +1,97 @@
+tipo: leccion
+id: a1-frontend-03
+nivel: A1
+tema: frontend
+orden: 7
+titulo: Where Is the Menu?
+objetivo: Decir dónde está cada cosa en la pantalla.
+gramatica: 'Preposiciones de lugar: in (dentro), on (sobre una superficie), at (un punto); también under, next to, between'
+lectura: |
+  Welcome to our new [[home page]]. Where is everything?
+
+  The [[logo]] is at the top of the page. The menu is on the left. The [[search box]] is next to the logo. There is a small icon in the search box.
+
+  The photos are in the middle. The [[title]] is under the photos. The [[form]] is at the bottom of the page. Your name goes in the first box.
+
+  The "Send" button is between the form and the [[footer]]. Easy, right?
+terminos:
+- home page
+- logo
+- search box
+- title
+- form
+- footer
+ejercicios:
+- id: a1-frontend-03-e1
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: The logo is ___ the top of the page.
+  respuesta: at
+  explicacion: 'Para un punto, como el extremo de arriba: at the top.'
+- id: a1-frontend-03-e2
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: The menu is ___ the left.
+  respuesta: 'on'
+  explicacion: Se dice siempre «on the left» y «on the right».
+- id: a1-frontend-03-e3
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: There is an icon ___ the search box. (dentro)
+  respuesta: in
+  explicacion: 'Dentro de una caja: in the box.'
+- id: a1-frontend-03-e4
+  tipo: opcion_multiple
+  enunciado: The title is ___ the photos. (debajo)
+  opciones:
+  - under
+  - 'on'
+  - between
+  correcta: 0
+  explicacion: «Under» es debajo.
+- id: a1-frontend-03-e5
+  tipo: opcion_multiple
+  enunciado: Which sentence is correct?
+  opciones:
+  - The box is next the logo.
+  - The box is next to the logo.
+  - The box is next of the logo.
+  correcta: 1
+  explicacion: La expresión completa es «next to» (al lado de).
+- id: a1-frontend-03-e6
+  tipo: ordenar
+  enunciado: Ordena para formar la frase.
+  piezas:
+  - The form
+  - is
+  - at the bottom
+  - of the page
+  explicacion: 'Orden: qué + to be + dónde.'
+- id: a1-frontend-03-e7
+  tipo: verdadero_falso
+  enunciado: ¿Verdadero o falso según la lectura?
+  afirmacion: The menu is on the right.
+  correcta: false
+  explicacion: La lectura dice «on the left», a la izquierda.
+- id: a1-frontend-03-e8
+  tipo: emparejar
+  enunciado: Empareja cada palabra con su traducción.
+  pares:
+  - a: home page
+    b: página de inicio
+  - a: logo
+    b: logotipo
+  - a: search box
+    b: cuadro de búsqueda
+  - a: title
+    b: título
+  - a: form
+    b: formulario
+  explicacion: Son las palabras clave de la lectura. Dilas en voz alta al unirlas.
+  terminos:
+  - home page
+  - logo
+  - search box
+  - title
+  - form
+revisado: false

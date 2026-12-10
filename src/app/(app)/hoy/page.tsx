@@ -100,6 +100,7 @@ export default async function HoyPage() {
         <Tarjeta aria-labelledby="h-siguiente">
           <h2 id="h-siguiente" className="text-lg font-semibold">¡Completaste {nivel}!</h2>
           <p className="mt-1 text-texto-suave">Has terminado todas las lecciones disponibles de este nivel.</p>
+          {nivel === 'A1' && <Link href="/perfil" className={ENLACE}>Pasar a A2 en Perfil</Link>}
         </Tarjeta>
       )}
     </div>

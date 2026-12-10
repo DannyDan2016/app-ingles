@@ -7,7 +7,7 @@ import { barajar } from '@/lib/aprendizaje/barajar';
 import { caminoDeNivel, getLeccion, getSituacion, leccionesDeNivel, preguntasEntrevista, todasLasLecciones, tramosDeNivel } from '@/lib/contenido/catalogo';
 import { estadoCamino } from '@/lib/contenido/camino';
 import { diaBogota } from '@/lib/tiempo/bogota';
-import { decidirDia, temasARepasar, temasDeLaSemana, type Dia, type Propuesta } from './dia';
+import { decidirDia, sinPendientesDeOtroNivel, temasARepasar, temasDeLaSemana, type Dia, type Propuesta } from './dia';
 import { diaDe, diasPrevios } from './plan.repo';
 import type { Tema } from './cierre';
 
@@ -38,7 +38,7 @@ export async function proponerDia(db: Db, u: { userId: string; nivelInicial: Niv
   // Nivel aún sin contenido (C1): se repasa lo ya estudiado en el plan.
   const estudiadas = new Set(previos.map((d) => d.leccionId));
   const respaldo = delNivel.length ? delNivel : todasLasLecciones().filter((l) => estudiadas.has(l.id));
-  return { propuesta: decidirDia(previos, siguiente, respaldo.map((l) => l.id)), nivel };
+  return { propuesta: decidirDia(sinPendientesDeOtroNivel(previos, nivel), siguiente, respaldo.map((l) => l.id)), nivel };
 }
 
 /** Enlaces de las tareas que dependen del tema. La pregunta de entrevista cambia cada día y es estable dentro del día. */
