@@ -1,6 +1,6 @@
 tipo: situaciones
 nivel: A1
-revisado: false
+revisado: true
 situaciones:
 - leccion: a1-qa-01
   contexto: equipo
