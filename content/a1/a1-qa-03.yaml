@@ -1,0 +1,96 @@
+tipo: leccion
+id: a1-qa-03
+nivel: A1
+tema: qa
+orden: 6
+titulo: There Is a Bug
+objetivo: Decir qué errores hay hoy en la aplicación.
+gramatica: 'There is (uno) / there are (varios). Negativo: there isn''t, there aren''t. Pregunta: Is there…? Are there…?'
+lectura: |
+  Good morning, team. This is my report for today.
+
+  There is a [[bug]] in the payment page. There is a red [[message]] on the screen, but there isn't a "back" button. There are two small [[errors|error]] in the menu too.
+
+  Are there problems with the login page? No, there aren't. The [[password]] box works well.
+
+  There are ten [[users|user]] in the test today. Is there a [[photo]] of the bug? Yes, there is. It is in my report.
+terminos:
+- bug
+- message
+- error
+- password
+- user
+- photo
+ejercicios:
+- id: a1-qa-03-e1
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: There ___ a bug in the menu.
+  respuesta: is
+  explicacion: 'Un solo fallo: there is.'
+- id: a1-qa-03-e2
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: There ___ two errors on the page.
+  respuesta: are
+  explicacion: 'Dos errores son varios: there are.'
+- id: a1-qa-03-e3
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: ___ there problems today?
+  respuesta: Are
+  explicacion: 'En la pregunta el verbo salta al principio: Are there…?'
+- id: a1-qa-03-e4
+  tipo: opcion_multiple
+  enunciado: How do you say «Hay un mensaje»?
+  opciones:
+  - It has a message.
+  - There is a message.
+  - There are a message.
+  correcta: 1
+  explicacion: «Hay» + una cosa = there is.
+- id: a1-qa-03-e5
+  tipo: opcion_multiple
+  enunciado: Which sentence is correct?
+  opciones:
+  - There aren't errors today.
+  - There isn't errors today.
+  - There no are errors today.
+  correcta: 0
+  explicacion: '«Errors» es plural: there aren''t.'
+- id: a1-qa-03-e6
+  tipo: ordenar
+  enunciado: Ordena para formar la frase.
+  piezas:
+  - There is
+  - a red message
+  - on the screen
+  explicacion: 'Orden: there is + qué + dónde.'
+- id: a1-qa-03-e7
+  tipo: verdadero_falso
+  enunciado: ¿Verdadero o falso según la lectura?
+  afirmacion: There are problems with the login page.
+  correcta: false
+  explicacion: La lectura pregunta por ellos y responde «No, there aren't».
+- id: a1-qa-03-e8
+  tipo: emparejar
+  enunciado: Empareja cada palabra con su traducción.
+  pares:
+  - a: bug
+    b: fallo del software (bug)
+  - a: message
+    b: mensaje
+  - a: error
+    b: error
+  - a: password
+    b: contraseña
+  - a: user
+    b: usuario o usuaria
+  explicacion: Son las palabras clave de la lectura. Dilas en voz alta al unirlas.
+  terminos:
+  - bug
+  - message
+  - error
+  - password
+  - user
+revisado: false

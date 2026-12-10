@@ -1,0 +1,130 @@
+tipo: glosario
+nivel: A1
+tema: qa
+entradas:
+- termino: tester
+  categoria: noun
+  traduccion_es: tester (quien prueba software)
+  definicion_en: A person who checks if an app works.
+  ejemplo_en: I am a tester.
+  nivel: A1
+  tema: qa
+- termino: team
+  categoria: noun
+  traduccion_es: equipo
+  definicion_en: A group of people who work together.
+  ejemplo_en: My team is small.
+  nivel: A1
+  tema: qa
+- termino: developer
+  categoria: noun
+  traduccion_es: desarrollador o desarrolladora
+  definicion_en: A person who writes code.
+  ejemplo_en: Ana is a developer.
+  nivel: A1
+  tema: qa
+- termino: lead
+  categoria: noun
+  traduccion_es: líder (del equipo)
+  definicion_en: The person who guides a team.
+  ejemplo_en: Tom is the team lead.
+  nivel: A1
+  tema: qa
+- termino: app
+  categoria: noun
+  traduccion_es: aplicación
+  definicion_en: A program on your phone or computer.
+  ejemplo_en: The app is new.
+  nivel: A1
+  tema: qa
+- termino: office
+  categoria: noun
+  traduccion_es: oficina
+  definicion_en: A place where people work.
+  ejemplo_en: The office is in the city.
+  nivel: A1
+  tema: qa
+- termino: start
+  categoria: verb
+  traduccion_es: empezar
+  definicion_en: To begin to do something.
+  ejemplo_en: I start work at eight.
+  nivel: A1
+  tema: qa
+- termino: test
+  categoria: verb
+  traduccion_es: probar
+  definicion_en: To use something to see if it works.
+  ejemplo_en: I test the app every day.
+  nivel: A1
+  tema: qa
+- termino: write
+  categoria: verb
+  traduccion_es: escribir
+  definicion_en: To make words with a pen or a keyboard.
+  ejemplo_en: I write a report.
+  nivel: A1
+  tema: qa
+- termino: report
+  categoria: noun
+  traduccion_es: informe
+  definicion_en: A text with information about your work.
+  ejemplo_en: The report is short.
+  nivel: A1
+  tema: qa
+- termino: login
+  categoria: noun
+  traduccion_es: inicio de sesión
+  definicion_en: The step where you enter your name and password.
+  ejemplo_en: The login page is slow.
+  nivel: A1
+  tema: qa
+- termino: check
+  categoria: verb
+  traduccion_es: revisar
+  definicion_en: To look at something to see if it is correct.
+  ejemplo_en: She checks the report.
+  nivel: A1
+  tema: qa
+- termino: bug
+  categoria: noun
+  traduccion_es: fallo del software (bug)
+  definicion_en: A problem in an app.
+  ejemplo_en: There is a bug in the app.
+  nivel: A1
+  tema: qa
+- termino: message
+  categoria: noun
+  traduccion_es: mensaje
+  definicion_en: Words that you read on the screen.
+  ejemplo_en: The message is red.
+  nivel: A1
+  tema: qa
+- termino: error
+  categoria: noun
+  traduccion_es: error
+  definicion_en: Something that is not correct.
+  ejemplo_en: There are two errors.
+  nivel: A1
+  tema: qa
+- termino: password
+  categoria: noun
+  traduccion_es: contraseña
+  definicion_en: A secret word to enter an app.
+  ejemplo_en: My password is long.
+  nivel: A1
+  tema: qa
+- termino: user
+  categoria: noun
+  traduccion_es: usuario o usuaria
+  definicion_en: A person who uses an app.
+  ejemplo_en: The user is not happy.
+  nivel: A1
+  tema: qa
+- termino: photo
+  categoria: noun
+  traduccion_es: foto
+  definicion_en: A picture from a camera or a phone.
+  ejemplo_en: The photo is in my report.
+  nivel: A1
+  tema: qa

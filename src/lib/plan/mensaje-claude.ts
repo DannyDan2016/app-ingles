@@ -33,8 +33,8 @@ export function mensajeClaude(d: Datos): string {
   partes.push(...bloque('My explanation of the topic, as if I were talking to a child. Correct it at the end and tell me what is missing:', d.explicacion));
   if (semanal) partes.push(...bloque('My text about this week. Correct it at the end:', d.escritura));
   partes.push(`Rules:
-1. Ask only ONE question at a time and wait for my answer. Use simple English for my level.
-2. If I make an important mistake, show me the correct sentence in one line and continue the role-play.
+1. Ask only ONE question at a time and wait for my answer. ${d.nivel === 'A1' ? 'I am a beginner: use short and slow sentences (8 words maximum) and only present simple.' : 'Use simple English for my level.'}
+2. If I make an important mistake, show me the correct sentence in one line${d.nivel === 'A1' ? ', explain it in Spanish in one short sentence,' : ''} and continue the role-play.
 3. If I get stuck, give me a hint, not the answer.
 4. Ask at least ${semanal ? 15 : 10} questions.
 5. When I write STOP, finish and write the evaluation IN SPANISH with this format:

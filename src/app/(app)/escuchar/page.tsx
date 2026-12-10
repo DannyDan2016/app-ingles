@@ -24,7 +24,13 @@ export default async function EscucharPage() {
   return (
     <div className="flex flex-col gap-4">
       <h1 className="text-2xl font-bold">Escuchar</h1>
-      {tramos.length === 0 ? <EstadoVacioNivel nivel={nivel} /> : (
+      {nivel === 'A1' ? (
+        <Tarjeta>
+          <h2 className="text-lg font-semibold">Escucha para empezar</h2>
+          <p className="mt-1 text-texto-suave">En A1 se escucha con audios lentos y cortos. Elige uno al día y hazlo tres veces: sin texto, con texto y repitiendo en voz alta.</p>
+          <a href="https://learnenglish.britishcouncil.org/free-resources/listening/a1" target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-11 items-center font-semibold text-primario underline">Abrir los audios A1 del British Council</a>
+        </Tarjeta>
+      ) : tramos.length === 0 ? <EstadoVacioNivel nivel={nivel} /> : (
         <>
           <p className="text-texto-suave">Fragmentos reales en inglés, con tres pasadas y preguntas de comprensión.</p>
           <ul className="flex flex-col gap-3">

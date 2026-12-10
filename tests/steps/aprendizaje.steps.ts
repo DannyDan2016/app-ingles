@@ -263,6 +263,12 @@ When('elijo una meta diaria de {int} minutos y la guardo', async ({ page }, min:
   await expect(page.getByRole('radio', { name: `${min} minutos`, exact: true })).toBeChecked();
 });
 
+When('elijo empezar por {string} y lo guardo', async ({ page }, nivel: string) => {
+  await page.getByRole('radio', { name: new RegExp(`^${nivel}:`) }).check();
+  await page.getByRole('button', { name: 'Guardar nivel' }).click();
+  await expect(page.getByText(`Nivel: ${nivel}`)).toBeVisible();
+});
+
 Then('Hoy muestra {string}', async ({ hoy, niveles }, texto: string) => {
   await niveles.irA('Hoy');
   await expect(hoy.textoMeta()).toContainText(texto);

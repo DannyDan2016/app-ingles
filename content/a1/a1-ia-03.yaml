@@ -1,0 +1,97 @@
+tipo: leccion
+id: a1-ia-03
+nivel: A1
+tema: ia
+orden: 12
+titulo: I Use AI to Learn
+objetivo: Explicar para qué usas cada herramienta.
+gramatica: 'Infinitivo de propósito: to + verbo = para (I use AI to learn). No se dice «for learn»'
+lectura: |
+  I use many tools at work. I use a [[browser]] to open the website. I use a small [[script]] to test the login. I use the chat to talk to my team.
+
+  I also use an AI assistant. I write a [[prompt]] to ask a question. I don't use it to copy answers. I use it to [[learn]].
+
+  Every night, I open my English app to [[practise]]. I read each [[sentence]] two times to remember it. Then I go to bed to sleep!
+terminos:
+- browser
+- script
+- prompt
+- learn
+- practise
+- sentence
+ejercicios:
+- id: a1-ia-03-e1
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: I use AI ___ learn English.
+  respuesta: to
+  explicacion: '«Para» + verbo = to + verbo: to learn.'
+- id: a1-ia-03-e2
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: I open the app to ___. (practicar)
+  respuesta: practise
+  aceptadas:
+  - practice
+  explicacion: 'Después de «to» el verbo va en su forma simple: to practise.'
+- id: a1-ia-03-e3
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: She writes a prompt ___ ask a question.
+  respuesta: to
+  explicacion: 'Dice para qué escribe el prompt: to ask.'
+- id: a1-ia-03-e4
+  tipo: opcion_multiple
+  enunciado: Which sentence is correct?
+  opciones:
+  - I use a script for test the login.
+  - I use a script to test the login.
+  - I use a script to testing the login.
+  correcta: 1
+  explicacion: 'Nunca «for + verbo»: se dice «to test».'
+- id: a1-ia-03-e5
+  tipo: opcion_multiple
+  enunciado: How do you say «para abrir la página»?
+  opciones:
+  - to open the page
+  - for open the page
+  - to opening the page
+  correcta: 0
+  explicacion: 'To + verbo simple: to open.'
+- id: a1-ia-03-e6
+  tipo: ordenar
+  enunciado: Ordena para formar la frase.
+  piezas:
+  - I use
+  - the chat
+  - to talk
+  - to my team
+  explicacion: 'Orden: qué uso + para qué (to + verbo) + con quién.'
+- id: a1-ia-03-e7
+  tipo: verdadero_falso
+  enunciado: ¿Verdadero o falso según la lectura?
+  afirmacion: The writer uses AI to copy answers.
+  correcta: false
+  explicacion: La lectura dice «I don't use it to copy answers. I use it to learn».
+- id: a1-ia-03-e8
+  tipo: emparejar
+  enunciado: Empareja cada palabra con su traducción.
+  pares:
+  - a: browser
+    b: navegador
+  - a: script
+    b: script (programa pequeño)
+  - a: prompt
+    b: instrucción para la IA (prompt)
+  - a: learn
+    b: aprender
+  - a: practise
+    b: practicar
+  explicacion: Son las palabras clave de la lectura. Dilas en voz alta al unirlas.
+  terminos:
+  - browser
+  - script
+  - prompt
+  - learn
+  - practise
+revisado: false

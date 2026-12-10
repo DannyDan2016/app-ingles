@@ -1,0 +1,130 @@
+tipo: glosario
+nivel: A1
+tema: ia
+entradas:
+- termino: assistant
+  categoria: noun
+  traduccion_es: asistente
+  definicion_en: A person or a program that helps you.
+  ejemplo_en: The assistant is fast.
+  nivel: A1
+  tema: ia
+- termino: client
+  categoria: noun
+  traduccion_es: cliente
+  definicion_en: A person who pays for your work.
+  ejemplo_en: The client is happy.
+  nivel: A1
+  tema: ia
+- termino: answer
+  categoria: noun
+  traduccion_es: respuesta
+  definicion_en: What you say after a question.
+  ejemplo_en: The answer is correct.
+  nivel: A1
+  tema: ia
+- termino: job
+  categoria: noun
+  traduccion_es: trabajo, función
+  definicion_en: The work a person does.
+  ejemplo_en: My job is fun.
+  nivel: A1
+  tema: ia
+- termino: data
+  categoria: noun
+  traduccion_es: datos
+  definicion_en: Information in a computer.
+  ejemplo_en: The data is private.
+  nivel: A1
+  tema: ia
+- termino: idea
+  categoria: noun
+  traduccion_es: idea
+  definicion_en: A thought about what to do.
+  ejemplo_en: It is a good idea.
+  nivel: A1
+  tema: ia
+- termino: tool
+  categoria: noun
+  traduccion_es: herramienta
+  definicion_en: A thing that helps you do a job.
+  ejemplo_en: This tool is free.
+  nivel: A1
+  tema: ia
+- termino: test
+  categoria: noun
+  traduccion_es: prueba
+  definicion_en: A way to see if something works.
+  ejemplo_en: I have ten tests.
+  nivel: A1
+  tema: ia
+- termino: number
+  categoria: noun
+  traduccion_es: número
+  definicion_en: A word or sign like 1, 2 or 3.
+  ejemplo_en: Ten is a number.
+  nivel: A1
+  tema: ia
+- termino: example
+  categoria: noun
+  traduccion_es: ejemplo
+  definicion_en: One thing that shows what you mean.
+  ejemplo_en: Give me an example.
+  nivel: A1
+  tema: ia
+- termino: result
+  categoria: noun
+  traduccion_es: resultado
+  definicion_en: What you have at the end of a test.
+  ejemplo_en: The result is good.
+  nivel: A1
+  tema: ia
+- termino: information
+  categoria: noun
+  traduccion_es: información
+  definicion_en: Facts about something.
+  ejemplo_en: I need some information.
+  nivel: A1
+  tema: ia
+- termino: browser
+  categoria: noun
+  traduccion_es: navegador
+  definicion_en: A program to open websites.
+  ejemplo_en: I open the browser.
+  nivel: A1
+  tema: ia
+- termino: script
+  categoria: noun
+  traduccion_es: script (programa pequeño)
+  definicion_en: A small program that does one job.
+  ejemplo_en: The script is short.
+  nivel: A1
+  tema: ia
+- termino: prompt
+  categoria: noun
+  traduccion_es: instrucción para la IA (prompt)
+  definicion_en: The text you write to an AI.
+  ejemplo_en: I write a clear prompt.
+  nivel: A1
+  tema: ia
+- termino: learn
+  categoria: verb
+  traduccion_es: aprender
+  definicion_en: To get new knowledge.
+  ejemplo_en: I learn English at home.
+  nivel: A1
+  tema: ia
+- termino: practise
+  categoria: verb
+  traduccion_es: practicar
+  definicion_en: To do something many times to do it better.
+  ejemplo_en: I practise every night.
+  nivel: A1
+  tema: ia
+- termino: sentence
+  categoria: noun
+  traduccion_es: frase
+  definicion_en: A group of words with a full idea.
+  ejemplo_en: Read the sentence.
+  nivel: A1
+  tema: ia

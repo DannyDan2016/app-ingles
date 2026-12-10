@@ -1,0 +1,97 @@
+tipo: leccion
+id: a1-ia-01
+nivel: A1
+tema: ia
+orden: 9
+titulo: Ana's Assistant
+objetivo: Decir de quién es cada cosa y cada tarea.
+gramatica: 'Posesivo con ''s: Ana''s test, the client''s idea. Plural terminado en -s: the users'' data'
+lectura: |
+  Ana has an AI [[assistant]]. Ana's assistant is very fast. It reads the [[client]]'s messages and writes an [[answer]].
+
+  Today, the client's question is difficult. The assistant's answer is not good. Ana reads it and writes a new one.
+
+  Tom's [[job]] is different. He checks the assistant's work. He also looks at the users' [[data]], because it is private.
+
+  This is the team's rule: the AI helps, but a person's [[idea]] is always first.
+terminos:
+- assistant
+- client
+- answer
+- job
+- data
+- idea
+ejercicios:
+- id: a1-ia-01-e1
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: This is ___ test. (de Ana)
+  respuesta: Ana's
+  explicacion: 'Primero el dueño con ''s y después la cosa: Ana''s test.'
+- id: a1-ia-01-e2
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: The ___ question is difficult. (del cliente)
+  respuesta: client's
+  explicacion: 'Un cliente: client + ''s.'
+- id: a1-ia-01-e3
+  tipo: completar
+  enunciado: Completa la frase.
+  texto: I check ___ code. (de Tom)
+  respuesta: Tom's
+  explicacion: Tom + 's = de Tom.
+- id: a1-ia-01-e4
+  tipo: opcion_multiple
+  enunciado: How do you say «la idea del equipo»?
+  opciones:
+  - the idea's team
+  - the team's idea
+  - the team idea's
+  correcta: 1
+  explicacion: 'El dueño va primero: the team''s idea.'
+- id: a1-ia-01-e5
+  tipo: opcion_multiple
+  enunciado: «Los datos de los usuarios» (varios)
+  opciones:
+  - the users' data
+  - the user's data
+  - the data's users
+  correcta: 0
+  explicacion: 'Si el plural ya termina en -s, solo añades el apóstrofo: users''.'
+- id: a1-ia-01-e6
+  tipo: ordenar
+  enunciado: Ordena para formar la frase.
+  piezas:
+  - Ana's assistant
+  - writes
+  - an answer
+  - for the client
+  explicacion: 'Orden: quién + verbo + qué + para quién.'
+- id: a1-ia-01-e7
+  tipo: verdadero_falso
+  enunciado: ¿Verdadero o falso según la lectura?
+  afirmacion: Tom checks the assistant's work.
+  correcta: true
+  explicacion: La lectura dice «He checks the assistant's work».
+- id: a1-ia-01-e8
+  tipo: emparejar
+  enunciado: Empareja cada palabra con su traducción.
+  pares:
+  - a: assistant
+    b: asistente
+  - a: client
+    b: cliente
+  - a: answer
+    b: respuesta
+  - a: job
+    b: trabajo, función
+  - a: data
+    b: datos
+  explicacion: Son las palabras clave de la lectura. Dilas en voz alta al unirlas.
+  terminos:
+  - assistant
+  - client
+  - answer
+  - job
+  - data
+revisado: false

@@ -1,0 +1,256 @@
+tipo: situaciones
+nivel: A1
+revisado: false
+situaciones:
+- leccion: a1-qa-01
+  contexto: equipo
+  titulo: 'Tu primer día: te presentas al equipo'
+  escena: 'It is nine in the morning. It is your first day. Four people are in a video call. They smile at you. The team lead says: ''Hello! Welcome to the team. Who are you?'''
+  imagina:
+  - 'Cierra los ojos 30 segundos: ¿cuántas caras ves en la llamada y quién te sonríe?'
+  - '¿Qué dices primero: tu nombre, tu trabajo o tu ciudad?'
+  - Dibuja a las cuatro personas y escribe «He is…» o «She is…» debajo de cada una.
+  frases:
+  - en: Hi, I am a tester.
+    es: Hola, soy tester.
+  - en: I am from Colombia.
+    es: Soy de Colombia.
+  - en: My team is small.
+    es: Mi equipo es pequeño.
+  - en: We are at work today.
+    es: Hoy estamos en el trabajo.
+  - en: I am not a developer.
+    es: No soy desarrollador.
+  claude: my friendly team lead on my first day at work
+  mision: Say who I am, what my job is and what my team is like.
+- leccion: a1-qa-02
+  contexto: daily
+  titulo: 'Daily: qué haces cada día'
+  escena: 'It is the daily meeting. You see five small windows on your screen. Your coffee is hot. The team lead looks at you and asks: ''What do you do every day?'''
+  imagina:
+  - 'Mira tu mañana como una película: ¿qué haces primero, después y al final?'
+  - '¿Qué hace tu compañera? Recuerda la -s: she tests, she writes.'
+  - Dibuja un reloj con tres momentos de tu día y una frase en cada uno.
+  frases:
+  - en: I start work at eight.
+    es: Empiezo a trabajar a las ocho.
+  - en: I test the app every day.
+    es: Pruebo la aplicación todos los días.
+  - en: She writes a report.
+    es: Ella escribe un informe.
+  - en: We don't work on Sundays.
+    es: No trabajamos los domingos.
+  - en: He doesn't test the login page.
+    es: Él no prueba la página de inicio de sesión.
+  claude: my team lead in a short daily meeting
+  mision: Say three things I do every day and one thing I don't do.
+- leccion: a1-frontend-01
+  contexto: equipo
+  titulo: Tu puesto de trabajo
+  escena: 'You are at your desk. A new colleague is on a video call with you. He wants to buy things for his home office. He asks: ''What do you have on your desk?'''
+  imagina:
+  - Mira tu escritorio de izquierda a derecha y nombra cada cosa en inglés.
+  - ¿Qué te falta? Dilo con «I don't have…».
+  - Dibuja tu escritorio y pon una etiqueta en inglés a cada objeto.
+  frases:
+  - en: I have a laptop and a mouse.
+    es: Tengo un portátil y un ratón.
+  - en: I have got two screens.
+    es: Tengo dos pantallas.
+  - en: She has a new keyboard.
+    es: Ella tiene un teclado nuevo.
+  - en: I don't have a printer.
+    es: No tengo impresora.
+  - en: We have a meeting today.
+    es: Tenemos una reunión hoy.
+  claude: a new colleague who is buying things for a home office
+  mision: Say what I have on my desk and what I don't have.
+- leccion: a1-backend-01
+  contexto: equipo
+  titulo: Cinco preguntas para una compañera nueva
+  escena: 'You are in the kitchen of the office. A new colleague makes coffee next to you. She smiles and says: ''Hi! I am new here.'' You want to know more about her.'
+  imagina:
+  - ¿Qué ves en la cocina? ¿Qué tiene en la mano tu compañera?
+  - 'Cuenta cinco preguntas con los dedos: what, where, when, who, how.'
+  - Dibuja a las dos personas y escribe una pregunta y una respuesta en globos.
+  frases:
+  - en: What do you do?
+    es: ¿A qué te dedicas?
+  - en: Where do you work?
+    es: ¿Dónde trabajas?
+  - en: Are you a developer?
+    es: ¿Eres desarrolladora?
+  - en: Do you like your job?
+    es: ¿Te gusta tu trabajo?
+  - en: When do you start work?
+    es: ¿Cuándo empiezas a trabajar?
+  claude: a new colleague in the office kitchen
+  mision: Ask you five questions, and then answer the same questions about me.
+- leccion: a1-frontend-02
+  contexto: equipo
+  titulo: Describes la pantalla a un compañero
+  escena: 'You are on a call, but your colleague can''t see your screen. You have the new shop page open. He says: ''I can''t see it. What is on the page?'''
+  imagina:
+  - 'Recorre la página con los ojos: arriba, en medio, abajo. ¿Qué hay?'
+  - ¿Es la primera vez que nombras ese objeto (a, an) o ya lo conocen los dos (the)?
+  - Dibuja la página con cuatro cajas y escribe a, an o the en cada una.
+  frases:
+  - en: I see a button and an icon.
+    es: Veo un botón y un icono.
+  - en: The button is green.
+    es: El botón es verde.
+  - en: It is an old image.
+    es: Es una imagen antigua.
+  - en: The menu is at the top.
+    es: El menú está arriba.
+  - en: I have an idea for the page.
+    es: Tengo una idea para la página.
+  claude: a colleague on a call who can't see my screen
+  mision: 'Describe the page: what is on it, and the color and size of each thing.'
+- leccion: a1-qa-03
+  contexto: daily
+  titulo: 'Daily: qué errores hay hoy'
+  escena: 'It is the daily meeting. You share your screen. There is a red message on the payment page. Everyone looks at it. The team lead asks: ''What problems are there today?'''
+  imagina:
+  - ¿De qué color es el mensaje y en qué parte de la pantalla está?
+  - 'Cuenta los errores: si hay uno, «there is»; si hay más, «there are».'
+  - Dibuja la pantalla y marca cada error con un círculo rojo.
+  frases:
+  - en: There is a bug in the app.
+    es: Hay un bug en la aplicación.
+  - en: There are two errors on this page.
+    es: Hay dos errores en esta página.
+  - en: There isn't a message.
+    es: No hay ningún mensaje.
+  - en: Are there any problems today?
+    es: ¿Hay algún problema hoy?
+  - en: There is a photo in my report.
+    es: Hay una foto en mi informe.
+  claude: my team lead, who wants to know the problems of today
+  mision: Say what bugs there are today and what works well.
+- leccion: a1-frontend-03
+  contexto: negocio
+  titulo: Guías a una clienta por la página
+  escena: 'A client is on the phone. She has your new home page open, but she is lost. She says: ''I can''t find anything. Where is the menu? Where is the form?'''
+  imagina:
+  - 'Imagina que tu dedo toca la pantalla: arriba, izquierda, en medio, abajo.'
+  - ¿Está dentro (in), encima de la superficie (on) o en un punto (at)?
+  - Dibuja la página y pon una flecha con in, on o at en cada elemento.
+  frases:
+  - en: The menu is on the left.
+    es: El menú está a la izquierda.
+  - en: The logo is at the top of the page.
+    es: El logo está en la parte de arriba de la página.
+  - en: Your name is in the box.
+    es: Tu nombre está en el cuadro.
+  - en: The button is next to the form.
+    es: El botón está al lado del formulario.
+  - en: The title is under the photo.
+    es: El título está debajo de la foto.
+  claude: a client on the phone who can't find anything on the page
+  mision: Tell you where the menu, the logo, the form and the button are.
+- leccion: a1-backend-02
+  contexto: equipo
+  titulo: Buscas una hora para la reunión
+  escena: 'Your calendar is open on the screen. It is full of colors. A colleague calls you: ''We need a meeting this week. When are you free?'''
+  imagina:
+  - 'Mira tu calendario: ¿qué color tiene cada reunión?'
+  - Di una hora (at), un día (on) y un mes (in).
+  - 'Dibuja tres círculos, de pequeño a grande: at, on, in.'
+  frases:
+  - en: The meeting is at nine.
+    es: La reunión es a las nueve.
+  - en: I am free on Monday.
+    es: Tengo tiempo libre el lunes.
+  - en: I work in the morning.
+    es: Trabajo por la mañana.
+  - en: The backup starts at night.
+    es: La copia de seguridad empieza de noche.
+  - en: The new version is ready in March.
+    es: La nueva versión está lista en marzo.
+  claude: a colleague who wants a meeting with me this week
+  mision: Say when I am free and when I am busy, and choose a day and a time.
+- leccion: a1-ia-01
+  contexto: daily
+  titulo: 'Daily: de quién es cada tarea'
+  escena: 'The board is on the screen with six cards. Every card has a name. One person is not here today. The team lead asks: ''Whose task is this?'''
+  imagina:
+  - 'Mira el tablero: ¿qué nombre hay en cada tarjeta?'
+  - 'Pon primero al dueño y después la cosa, como una etiqueta: Ana''s test.'
+  - Dibuja seis tarjetas y escribe el nombre con 's en cada una.
+  frases:
+  - en: This is Ana's test.
+    es: Esta es la prueba de Ana.
+  - en: Tom's job is different.
+    es: El trabajo de Tom es diferente.
+  - en: The client's question is difficult.
+    es: La pregunta del cliente es difícil.
+  - en: I have the team's report.
+    es: Tengo el informe del equipo.
+  - en: The assistant's answer is not correct.
+    es: La respuesta del asistente no es correcta.
+  claude: my team lead, who looks at the board and asks whose task it is
+  mision: Say whose task each card is and what each person does.
+- leccion: a1-ia-02
+  contexto: equipo
+  titulo: Cuánto tiempo y cuántas pruebas
+  escena: 'It is two in the afternoon. There is a clock on the wall and a list of tests on your screen. The product owner walks in and asks: ''How many tests do you have? How much time do you need?'''
+  imagina:
+  - ¿Lo puedes contar con los dedos (tests) o no (time, information)?
+  - 'Mira el reloj: ¿cuánto tiempo queda y cuántas pruebas hay en la lista?'
+  - 'Dibuja dos columnas: «many» con puntitos y «much» con un vaso de agua.'
+  frases:
+  - en: How many tests do we have?
+    es: ¿Cuántas pruebas tenemos?
+  - en: How much time do you need?
+    es: ¿Cuánto tiempo necesitas?
+  - en: I have some questions.
+    es: Tengo algunas preguntas.
+  - en: We don't have any results.
+    es: No tenemos ningún resultado.
+  - en: I need some information.
+    es: Necesito información.
+  claude: the product owner, who wants to know how much time and how many tests there are
+  mision: Say how many tests I have, how much time I need and what I don't have.
+- leccion: a1-backend-03
+  contexto: entrevista
+  titulo: 'Entrevista: háblame de ti'
+  escena: 'You are in a video interview. The interviewer has a kind face and a notebook. Your camera is on. She says: ''Let''s start. Tell me about your city and your company.'''
+  imagina:
+  - ¿Qué ves por la ventana de tu ciudad? ¿Qué hace tu empresa?
+  - ¿Hablas en general (software) o de uno concreto (the software in my company)?
+  - 'Dibuja un mapa con tu casa, tu empresa y el camino: «I go to work by…».'
+  frases:
+  - en: I live in Bogota.
+    es: Vivo en Bogotá.
+  - en: The city is big.
+    es: La ciudad es grande.
+  - en: I study English every day.
+    es: Estudio inglés todos los días.
+  - en: I like technology.
+    es: Me gusta la tecnología.
+  - en: The company is small, but the team is great.
+    es: La empresa es pequeña, pero el equipo es genial.
+  claude: a kind interviewer in my first interview in English
+  mision: Talk about my city, my company and my team in five short sentences.
+- leccion: a1-ia-03
+  contexto: entrevista
+  titulo: 'Entrevista: para qué usas cada herramienta'
+  escena: 'You are in a video interview. Your CV is on the interviewer''s screen. He points to a list of tools and asks: ''You use many tools. What do you use them for?'''
+  imagina:
+  - Pon tus tres herramientas sobre una mesa imaginaria. ¿Para qué sirve cada una?
+  - 'Une cada herramienta con su acción: browser → to open, script → to test.'
+  - Dibuja tres herramientas con una flecha y escribe «to…» en cada flecha.
+  frases:
+  - en: I use a browser to open the website.
+    es: Uso un navegador para abrir el sitio web.
+  - en: I use Playwright to test the app.
+    es: Uso Playwright para probar la aplicación.
+  - en: I use AI to learn English.
+    es: Uso la IA para aprender inglés.
+  - en: We have a meeting to plan the week.
+    es: Tenemos una reunión para planear la semana.
+  - en: I write a report to help the team.
+    es: Escribo un informe para ayudar al equipo.
+  claude: an interviewer who asks about the tools on my CV
+  mision: Say three tools I use and what I use each one for.

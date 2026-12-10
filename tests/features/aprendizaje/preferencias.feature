@@ -14,6 +14,13 @@ Característica: Preferencias y niveles sin contenido
     Cuando elijo una meta diaria de 15 minutos y la guardo
     Entonces Hoy muestra "de 15 min"
 
+  Escenario: Bajar a A1 desde Perfil abre el camino A1
+    Dado que tengo una cuenta con nivel "A2"
+    Cuando abro la sección "Perfil"
+    Y elijo empezar por "A1" y lo guardo
+    Y abro la página "/leccion/a1-qa-01"
+    Entonces veo el encabezado "My New Team"
+
   Escenario: Un nivel posterior sigue bloqueado hasta aprobar la evaluación
     Dado que tengo una cuenta con nivel "A2"
     Cuando abro la página "/camino/B1"

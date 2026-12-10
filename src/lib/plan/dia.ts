@@ -9,6 +9,12 @@ export const REPASO_HACE = [1, 3, 7, 14] as const;
 export const temaAprobado = (d: Pick<Dia, 'tipo' | 'notaTest' | 'cerradoAt'>): boolean =>
   d.tipo === 'tema' && d.cerradoAt !== null && (d.notaTest ?? 0) >= NOTA_APROBADO;
 
+/** Al cambiar de nivel, un tema sin aprobar del nivel anterior deja de arrastrarse. */
+export function sinPendientesDeOtroNivel(previos: Dia[], nivel: Dia['nivel']): Dia[] {
+  const i = previos.findIndex((d) => d.nivel === nivel || d.tipo !== 'tema' || temaAprobado(d));
+  return i === -1 ? [] : previos.slice(i);
+}
+
 const unicos = (xs: (string | null)[]): string[] => [...new Set(xs.filter((x): x is string => x !== null))];
 
 /** Temas aprobados desde la última semanal cerrada, del más reciente al más antiguo. `previos`: del más reciente al más antiguo. */
